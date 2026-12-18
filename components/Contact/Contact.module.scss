@@ -1,0 +1,19 @@
+@use "@/styles/tokens" as *;
+@use "@/styles/mixins" as *;
+.section { padding: var(--space-7) 20px; background: var(--lumen); color: var(--ink); }
+.section > div { max-width: 1440px; margin: auto; }
+.eyebrow { margin: 0 0 18px; font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; }
+.section h2 { max-width: 900px; margin: 0 0 26px; font-size: clamp(2.3rem, 8vw, 6.5rem); }
+.email { display: inline-flex; max-width: 100%; align-items: center; gap: 12px; overflow-wrap: anywhere; font-family: var(--font-space), sans-serif; font-size: clamp(1.05rem, 4.7vw, 3.2rem); font-weight: 700; letter-spacing: -.05em; }
+.arrow { flex: 0 0 24px; width: 24px; }
+.socials { display: flex; gap: 8px; margin: 42px 0 0; padding: 0; list-style: none; }
+.socials a { display: grid; width: 48px; height: 48px; place-items: center; border: 1px solid color-mix(in srgb, var(--ink) 35%, transparent); border-radius: 50%; }
+.socials svg { width: 19px; height: 19px; }
+@include breakpoint(768px) { .section { padding: var(--space-8) 8vw; } .socials { margin-top: 56px; } }
+@include hover-capable {
+  @include reduced-motion {
+    .email:hover .arrow { transform: translateX(5px); }
+    .socials a:hover { color: var(--paper); background: var(--ink); }
+    .arrow, .socials a { transition: transform .2s ease, color .2s ease, background .2s ease; }
+  }
+}

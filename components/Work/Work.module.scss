@@ -1,0 +1,13 @@
+@use "@/styles/tokens" as *;
+@use "@/styles/mixins" as *;
+.section { max-width: 1700px; margin: auto; padding: var(--space-7) 20px; }
+.heading { display: grid; gap: 24px; margin-bottom: 30px; }
+.heading h2 { margin: 8px 0 0; font-size: clamp(2rem, 6vw, 5rem); }
+.eyebrow { margin: 0; color: var(--lumen); font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 12px; }
+.leaving, .entering { opacity: 0; transform: scale(.985); }
+@include breakpoint(480px) { .grid { gap: 32px 16px; } }
+@include breakpoint(768px) { .section { padding: var(--space-8) 5vw; } .heading { grid-template-columns: 1fr auto; align-items: end; } .grid { gap: 40px 20px; } }
+@include breakpoint(1024px) { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px 24px; } }
+@include breakpoint(1440px) { .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@include reduced-motion { .grid { transition: opacity .16s ease, transform .16s ease; } }

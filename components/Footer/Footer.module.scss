@@ -1,0 +1,7 @@
+@use "@/styles/tokens" as *;
+@use "@/styles/mixins" as *;
+.footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; padding: 22px 20px max(22px, env(safe-area-inset-bottom)); color: var(--mute); font-size: .75rem; }
+.footer p { margin: 0; }
+.footer a { color: var(--paper); }
+@include breakpoint(768px) { .footer { padding-inline: 8vw; } }
+@include hover-capable { .footer a:hover { color: var(--lumen); } }

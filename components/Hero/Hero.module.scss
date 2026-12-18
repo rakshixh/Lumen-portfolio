@@ -1,0 +1,13 @@
+@use "@/styles/tokens" as *;
+@use "@/styles/mixins" as *;
+.hero { position: relative; display: flex; min-height: 100vh; min-height: 100svh; overflow: hidden; align-items: center; padding: 100px 6vw 84px; background: var(--ink); }
+.image { object-fit: cover; object-position: center; }
+.shade { position: absolute; inset: 0; background: color-mix(in srgb, var(--ink) 42%, transparent); }
+.content { position: relative; z-index: 1; width: 100%; max-width: 1600px; margin: auto; }
+.kicker { margin: 0 0 18px 8px; font-size: .85rem; letter-spacing: .14em; text-transform: uppercase; }
+.title { max-width: 100%; margin: 0; overflow-wrap: anywhere; font-size: clamp(3.5rem, 14vw, 12rem); line-height: .82; }
+.cue { position: absolute; z-index: 1; bottom: max(28px, env(safe-area-inset-bottom)); left: 6vw; display: flex; min-height: 48px; align-items: center; gap: 12px; color: var(--paper); font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; }
+.cue span { width: 1px; height: 28px; background: var(--lumen); }
+@include breakpoint(768px) { .hero { padding-inline: 9vw; } .cue { left: 9vw; } }
+@include reduced-motion { .cue span { animation: cue 1.8s ease-in-out infinite alternate; } }
+@keyframes cue { to { transform: scaleY(.55); transform-origin: top; } }

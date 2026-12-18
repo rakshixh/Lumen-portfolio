@@ -1,0 +1,23 @@
+@use "@/styles/tokens" as *;
+@use "@/styles/mixins" as *;
+
+.header { position: fixed; z-index: var(--nav-z); inset: 0 0 auto; padding: 0 20px; }
+.solid { background: var(--surface); }
+.nav { max-width: 1440px; min-height: 72px; margin: auto; display: flex; align-items: center; justify-content: space-between; }
+.logo { z-index: 2; font-size: 1.65rem; letter-spacing: -.08em; }
+.links { position: fixed; inset: 0; display: flex; flex-direction: column; justify-content: center; gap: 20px; padding: 28px; background: var(--surface); opacity: 0; visibility: hidden; }
+.links a { font-family: var(--font-space), sans-serif; font-size: clamp(2.5rem, 12vw, 5rem); font-weight: 700; }
+.open { opacity: 1; visibility: visible; }
+.toggle { z-index: 2; display: grid; place-content: center; gap: 6px; width: 48px; height: 48px; padding: 12px; border: 1px solid var(--line); border-radius: var(--radius); background: transparent; cursor: pointer; }
+.toggle span { width: 20px; height: 1px; background: var(--paper); }
+.open ~ .toggle span:first-child { transform: translateY(3.5px) rotate(45deg); }
+.open ~ .toggle span:last-child { transform: translateY(-3.5px) rotate(-45deg); }
+.skip { position: absolute; top: 8px; left: 8px; padding: 10px 14px; transform: translateY(-150%); color: var(--ink); background: var(--lumen); }
+.skip:focus { transform: translateY(0); }
+@include breakpoint(768px) {
+  .header { padding-inline: 5vw; }
+  .toggle { display: none; }
+  .links, .open { position: static; flex-direction: row; gap: clamp(24px, 4vw, 56px); padding: 0; background: transparent; opacity: 1; visibility: visible; transition: none; }
+  .links a { font-family: var(--font-inter), sans-serif; font-size: .82rem; font-weight: 500; text-transform: uppercase; letter-spacing: .12em; }
+}
+@include reduced-motion { .header, .toggle span, .links { transition: background .25s ease, transform .2s ease, opacity .2s ease, visibility .2s; } }

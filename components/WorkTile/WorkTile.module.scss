@@ -1,0 +1,24 @@
+@use "@/styles/tokens" as *;
+@use "@/styles/mixins" as *;
+.tile { min-width: 0; margin: 0; }
+.imageWrap { position: relative; display: block; width: 100%; overflow: hidden; padding: 0; border: 0; text-align: left; background: var(--surface); cursor: pointer; }
+.imageWrap img { width: 100%; height: auto; aspect-ratio: var(--tile-ratio, 4 / 5); object-fit: cover; }
+.overlay { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: flex-end; gap: 8px; padding: 16px; background: color-mix(in srgb, var(--ink) 52%, transparent); opacity: 0; }
+.title { font-family: var(--font-space), sans-serif; font-size: clamp(1.4rem, 4vw, 2.5rem); font-weight: 700; transform: translateY(12px); }
+.title::after { display: block; width: 36px; height: 2px; margin-top: 8px; background: var(--lumen); content: ""; }
+.category { color: var(--paper); font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; }
+.caption { display: flex; justify-content: space-between; gap: 8px; padding: 9px 0 0; font-size: .75rem; }
+.caption span:last-child { color: var(--mute); text-align: right; }
+@include hover-capable {
+  .caption { opacity: 0; }
+  .tile:hover .imageWrap img { transform: scale(1.04); }
+  .tile:hover .overlay { opacity: 1; }
+  .tile:hover .title { transform: translateY(0); }
+}
+.imageWrap:focus-visible .overlay { opacity: 1; }
+.imageWrap:focus-visible .title { transform: translateY(0); }
+@include reduced-motion {
+  .imageWrap img { transition: transform .5s var(--ease); }
+  .overlay { transition: opacity .25s ease; }
+  .title { transition: transform .25s ease; }
+}

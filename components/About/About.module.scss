@@ -1,0 +1,18 @@
+@use "@/styles/tokens" as *;
+@use "@/styles/mixins" as *;
+.section { padding: var(--space-7) 20px; }
+.intro { display: grid; max-width: 1440px; gap: 34px; margin: auto; }
+.portrait { overflow: hidden; background: var(--surface); }
+.portrait img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.copy { align-self: center; }
+.eyebrow { margin: 0 0 14px; color: var(--lumen); font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; }
+.copy h2 { margin: 0 0 22px; font-size: clamp(2.4rem, 7vw, 5.5rem); }
+.owner { color: var(--paper); font-size: .82rem; }
+.bio { max-width: 48ch; color: var(--mute); font-size: 1rem; }
+.stats { display: grid; max-width: 1440px; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 18px; margin: 48px auto 0; padding-top: 30px; border-top: 1px solid var(--line); }
+@include breakpoint(768px) {
+  .section { padding: var(--space-8) 8vw; }
+  .intro { grid-template-columns: minmax(0, .9fr) minmax(0, 1fr); align-items: center; gap: clamp(32px, 8vw, 120px); }
+  .stats { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 72px; }
+  .copy > p:last-child { font-size: 1.125rem; }
+}

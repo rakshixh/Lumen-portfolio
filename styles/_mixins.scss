@@ -1,0 +1,19 @@
+@mixin breakpoint($width) {
+  @media (min-width: $width) { @content; }
+}
+
+@mixin fluid-type($min, $preferred, $max) {
+  font-size: clamp($min, $preferred, $max);
+}
+
+@mixin focus-ring {
+  &:focus-visible { outline: 2px solid var(--volt); outline-offset: 4px; }
+}
+
+@mixin hover-capable {
+  @media (hover: hover) and (pointer: fine) { @content; }
+}
+
+@mixin reduced-motion {
+  @media (prefers-reduced-motion: no-preference) { @content; }
+}
