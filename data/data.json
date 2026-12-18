@@ -1,0 +1,109 @@
+{
+  "site": {
+    "name": "LUMEN",
+    "tagline": "Seen, not said.",
+    "homeHref": "/",
+    "title": "LUMEN | Alex Morgan",
+    "description": "Visual-first creative portfolio by Alex Morgan.",
+    "url": "https://lumen-portfolio.example",
+    "themeColor": "#171612",
+    "ogImage": "/opengraph-image",
+    "iconColor": "#FFC93C",
+    "language": "en"
+  },
+  "owner": { "name": "Alex Morgan", "role": "Photographer & Art Director", "location": "Brooklyn, New York" },
+  "nav": {
+    "links": [
+      { "label": "Work", "href": "/#work" },
+      { "label": "Gallery", "href": "/gallery" },
+      { "label": "About", "href": "/#about" },
+      { "label": "Contact", "href": "/#contact" }
+    ],
+    "navigationLabel": "Main navigation",
+    "siteNameLabel": "LUMEN home",
+    "backToTopLabel": "Back to top",
+    "skipLinkLabel": "Skip to content",
+    "menuOpenLabel": "Open menu",
+    "menuCloseLabel": "Close menu"
+  },
+  "hero": {
+    "title": "LUMEN",
+    "subtitle": "Seen, not said.",
+    "image": { "src": "https://picsum.photos/seed/lumen-hero/1920/1200", "alt": "Cinematic light cutting through a dark architectural space" },
+    "scrollCueLabel": "Scroll to explore"
+  },
+  "work": {
+    "eyebrow": "A selection",
+    "sectionTitle": "Selected work",
+    "filters": ["All", "Photography", "Campaign", "Moving image"],
+    "projects": [
+      { "id": 1, "title": "Neon", "category": "Photography", "image": { "src": "https://picsum.photos/seed/lumen-01/900/1200", "alt": "Portrait in vivid neon light", "width": 900, "height": 1200 }, "caption": "Color after dark" },
+      { "id": 2, "title": "Silence", "category": "Campaign", "image": { "src": "https://picsum.photos/seed/lumen-02/1200/850", "alt": "Minimal modern building beneath a pale sky", "width": 1200, "height": 850 }, "caption": "A study in stillness" },
+      { "id": 3, "title": "Drift", "category": "Moving image", "image": { "src": "https://picsum.photos/seed/lumen-03/1000/1000", "alt": "Abstract motion and shadow on a sculptural surface", "width": 1000, "height": 1000 }, "caption": "Motion in quiet places" },
+      { "id": 4, "title": "Afterglow", "category": "Photography", "image": { "src": "https://picsum.photos/seed/lumen-04/1000/1300", "alt": "Warm evening light across a city rooftop", "width": 1000, "height": 1300 }, "caption": "The last light of day" },
+      { "id": 5, "title": "Form", "category": "Campaign", "image": { "src": "https://picsum.photos/seed/lumen-05/1200/900", "alt": "Sculptural product photographed against a clean backdrop", "width": 1200, "height": 900 }, "caption": "Objects with presence" },
+      { "id": 6, "title": "Blue hour", "category": "Photography", "image": { "src": "https://picsum.photos/seed/lumen-06/900/1200", "alt": "A lone figure on a blue city street at dusk", "width": 900, "height": 1200 }, "caption": "Between day and night" },
+      { "id": 7, "title": "Pulse", "category": "Moving image", "image": { "src": "https://picsum.photos/seed/lumen-07/1200/850", "alt": "Close detail of a rhythmic light installation", "width": 1200, "height": 850 }, "caption": "Light in motion" },
+      { "id": 8, "title": "Still life", "category": "Campaign", "image": { "src": "https://picsum.photos/seed/lumen-08/1000/1000", "alt": "Thoughtfully composed still life with natural textures", "width": 1000, "height": 1000 }, "caption": "Everyday, reconsidered" },
+      { "id": 9, "title": "Open air", "category": "Photography", "image": { "src": "https://picsum.photos/seed/lumen-09/1000/1300", "alt": "Open landscape framed by dramatic clouds", "width": 1000, "height": 1300 }, "caption": "A wider point of view" }
+    ]
+  },
+  "featured": {
+    "eyebrow": "Selected projects · 01—04",
+    "sectionTitle": "Creative gallery",
+    "items": [
+      { "number": "01", "title": "Neon", "image": { "src": "https://picsum.photos/seed/lumen-01/1200/800", "alt": "Portrait in vivid neon light" }, "projectId": 1 },
+      { "number": "02", "title": "Silence", "image": { "src": "https://picsum.photos/seed/lumen-02/1200/800", "alt": "Minimal modern building beneath a pale sky" }, "projectId": 2 },
+      { "number": "03", "title": "Drift", "image": { "src": "https://picsum.photos/seed/lumen-03/1200/800", "alt": "Abstract motion and shadow on a sculptural surface" }, "projectId": 3 },
+      { "number": "04", "title": "Afterglow", "image": { "src": "https://picsum.photos/seed/lumen-04/1200/800", "alt": "Warm evening light across a city rooftop" }, "projectId": 4 }
+    ]
+  },
+  "gallery": {
+    "eyebrow": "The visual archive",
+    "sectionTitle": "A world in frames",
+    "description": "Selected images, campaigns, and moving studies. Filter by discipline, then open any frame to explore.",
+    "imageHint": "For local files, put images in public/images and use /images/filename.ext",
+    "homeSelection": ["photo-neon", "campaign-silence", "photo-afterglow"],
+    "categories": [
+      { "name": "Photography", "items": [
+        { "id": "photo-neon", "title": "Neon", "caption": "Color after dark", "alt": "Portrait in vivid neon light", "src": "https://picsum.photos/seed/lumen-01/900/1200" },
+        { "id": "photo-afterglow", "title": "Afterglow", "caption": "The last light of day", "alt": "Warm evening light across a city rooftop", "src": "https://picsum.photos/seed/lumen-04/1000/1300" },
+        { "id": "photo-blue-hour", "title": "Blue hour", "caption": "Between day and night", "alt": "A lone figure on a blue city street at dusk", "src": "https://picsum.photos/seed/lumen-06/900/1200" },
+        { "id": "photo-open-air", "title": "Open air", "caption": "A wider point of view", "alt": "Open landscape framed by dramatic clouds", "src": "https://picsum.photos/seed/lumen-09/1000/1300" }
+      ] },
+      { "name": "Campaign", "items": [
+        { "id": "campaign-silence", "title": "Silence", "caption": "A study in stillness", "alt": "Minimal modern building beneath a pale sky", "src": "https://picsum.photos/seed/lumen-02/1200/850" },
+        { "id": "campaign-form", "title": "Form", "caption": "Objects with presence", "alt": "Sculptural product photographed against a clean backdrop", "src": "https://picsum.photos/seed/lumen-05/1200/900" },
+        { "id": "campaign-still-life", "title": "Still life", "caption": "Everyday, reconsidered", "alt": "Thoughtfully composed still life with natural textures", "src": "https://picsum.photos/seed/lumen-08/1000/1000" }
+      ] },
+      { "name": "Moving image", "items": [
+        { "id": "motion-drift", "title": "Drift", "caption": "Motion in quiet places", "alt": "Abstract motion and shadow on a sculptural surface", "src": "https://picsum.photos/seed/lumen-03/1000/1000" },
+        { "id": "motion-pulse", "title": "Pulse", "caption": "Light in motion", "alt": "Close detail of a rhythmic light installation", "src": "https://picsum.photos/seed/lumen-07/1200/850" }
+      ] }
+    ]
+  },
+  "about": {
+    "eyebrow": "A little context",
+    "sectionTitle": "The eye behind it",
+    "portrait": { "src": "https://picsum.photos/seed/lumen-portrait/1000/1200", "alt": "Photographer Alex Morgan in the studio" },
+    "bio": "Alex Morgan is a photographer and art director drawn to honest light and unexpected detail. Working across image-making, campaigns, and moving image, Alex builds visual worlds with feeling. Based in Brooklyn, available everywhere.",
+    "stats": [
+      { "value": 12, "suffix": "+", "label": "Years looking" },
+      { "value": 86, "suffix": "", "label": "Projects made" },
+      { "value": 24, "suffix": "", "label": "Places explored" },
+      { "value": 4, "suffix": "", "label": "Creative disciplines" }
+    ]
+  },
+  "contact": {
+    "eyebrow": "The next frame starts here",
+    "sectionTitle": "Have a good one in mind?",
+    "email": "hello@lumen.studio",
+    "socials": [
+      { "name": "Instagram", "url": "https://instagram.com", "icon": "instagram" },
+      { "name": "Behance", "url": "https://behance.net", "icon": "behance" },
+      { "name": "LinkedIn", "url": "https://linkedin.com", "icon": "linkedin" }
+    ]
+  },
+  "footer": { "text": "© 2026 Alex Morgan. All rights reserved." },
+  "lightbox": { "closeLabel": "Close image viewer", "prevLabel": "Previous project", "nextLabel": "Next project" }
+}

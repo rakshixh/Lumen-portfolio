@@ -1,0 +1,7 @@
+@use "@/styles/tokens" as *;
+@use "@/styles/mixins" as *;
+.cursor { position: fixed; z-index: 60; inset: 0; pointer-events: none; }
+.dot, .ring { position: absolute; top: -4px; left: -4px; border-radius: 50%; }
+.dot { width: 8px; height: 8px; background: var(--flare); }
+.ring { width: 30px; height: 30px; margin: -11px 0 0 -11px; border: 1px solid var(--flare); opacity: .7; }
+@include reduced-motion { .ring { transition: width .2s ease, height .2s ease, margin .2s ease; } .grow { width: 48px; height: 48px; margin: -20px 0 0 -20px; } }

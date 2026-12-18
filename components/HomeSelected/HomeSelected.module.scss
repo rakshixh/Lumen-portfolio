@@ -1,0 +1,16 @@
+@use "@/styles/mixins" as *;
+.section{padding:clamp(72px,10vw,140px) 6vw;color:var(--ink);background:var(--paper)}
+.heading{display:flex;max-width:1500px;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:12px;margin:0 auto 30px}
+.eyebrow{margin:0 0 12px;color:var(--lumen);font-size:.7rem;letter-spacing:.15em;text-transform:uppercase}
+.heading h2{margin:0;font-size:clamp(2.5rem,7vw,6rem);letter-spacing:-.07em}
+.all{display:inline-flex;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid var(--lumen);font-size:.82rem;white-space:nowrap}.all span{color:var(--lumen)}
+.grid{display:grid;max-width:1500px;grid-template-columns:1fr;gap:28px 18px;margin:auto}
+.card{display:grid;align-self:start;align-content:start;min-width:0;gap:10px}.image{display:block;overflow:hidden;background:#26241e;aspect-ratio:4/5}.card:nth-child(2) .image{aspect-ratio:4/3}.card img{width:100%;height:100%;object-fit:cover;transition:transform .65s cubic-bezier(.2,.7,.2,1)}
+.label{font-family:var(--font-space),sans-serif;font-size:1rem}
+.separator{width:100%;max-width:1500px;height:1px;margin:32px auto 0;background:var(--line)}
+@media(max-width:767px){.section{padding-top:64px;padding-bottom:24px}}
+@include breakpoint(768px){.section{padding-bottom:56px}}
+@include hover-capable{.card:hover img{transform:scale(1.035)}.all:hover{color:var(--lumen)}}
+@include breakpoint(600px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 20px}.heading{margin-bottom:38px}.separator{margin-top:40px}}
+@include breakpoint(950px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 28px}}
+@media(prefers-reduced-motion:reduce){.card img{transition:none}}

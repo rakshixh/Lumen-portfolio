@@ -1,0 +1,11 @@
+@use "@/styles/mixins" as *;
+.tile{min-width:0;margin:0}.imageWrap{position:relative;display:block;width:100%;aspect-ratio:4/5;overflow:hidden;padding:0;border:1px solid #d8cfbf;text-align:left;background:#e8e0d2;cursor:pointer;isolation:isolate}
+.art{position:absolute;inset:0;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 50%,#d8c39a,#b89d70 35%,#443c30 36%,#1c1b18 73%);transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.art i{position:absolute;width:57%;aspect-ratio:1;border:1px solid #ead8b4aa;border-radius:50%;transform:rotate(-28deg) scaleY(.53);animation:tile-orbit 24s linear infinite}.art i:nth-child(2){width:76%;transform:rotate(48deg) scaleY(.5);animation-direction:reverse;animation-duration:32s}.art i:nth-child(3){width:36%;background:radial-gradient(circle at 35% 30%,#fff4d9,#a8854f 65%,#4a3726);box-shadow:0 16px 50px #0007;animation:tile-float 4s ease-in-out infinite alternate}
+.tone1 .art{background:linear-gradient(145deg,#e8e4d9,#9c988b 48%,#3b3b37)}.tone2 .art{background:radial-gradient(ellipse at 50% 70%,#bd8e67,#4c3a32 46%,#171615 74%)}.tone3 .art{background:linear-gradient(35deg,#292d2e,#b5a28a,#e8d8bb)}.tone4 .art{background:radial-gradient(circle at 44% 40%,#e5d1ab,#8c7050 30%,#312b23 70%)}.tone5 .art{background:linear-gradient(130deg,#bcc3bf,#4c5752 50%,#1d2422)}
+.overlay{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;padding:20px;background:linear-gradient(transparent 40%,#111a);opacity:0}.title{font-family:var(--font-space),sans-serif;font-size:clamp(1.4rem,4vw,2.5rem);font-weight:600}.title:after{display:block;width:36px;height:1px;margin-top:8px;background:var(--lumen);content:""}.category{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase}.index{position:absolute;top:14px;left:15px;color:#fff;font-size:.68rem;letter-spacing:.12em}.caption{display:flex;justify-content:space-between;gap:8px;padding:10px 0 0;font-size:.75rem}.caption span:last-child{color:var(--mute);text-align:right}
+@include hover-capable{.tile:hover .art{transform:scale(1.045)}.tile:hover .overlay{opacity:1}}
+@keyframes tile-orbit{to{rotate:360deg}}
+@keyframes tile-float{to{transform:translateY(-8px)}}
+@media(prefers-reduced-motion:reduce){.art i{animation:none}}
+.imageWrap:focus-visible .overlay{opacity:1}
