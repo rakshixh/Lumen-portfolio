@@ -1,7 +1,7 @@
 import { getData } from "@/lib/getData";
 import Nav from "@/components/Nav/Nav";
 import Hero from "@/components/Hero/Hero";
-import WorkGallery from "@/components/WorkGallery/WorkGallery";
+import HomeSelected from "@/components/HomeSelected/HomeSelected";
 import About from "@/components/About/About";
 import Contact from "@/components/Contact/Contact";
 import Footer from "@/components/Footer/Footer";
@@ -18,7 +18,7 @@ export default function Home() {
       <Nav data={{ ...nav, siteName: site.name, homeHref: site.homeHref }} />
       <main id="main">
         <Hero data={data.hero} />
-        <WorkGallery work={data.work} featured={data.featured} lightbox={data.lightbox} />
+        <HomeSelected data={data.gallery} title={data.work?.sectionTitle} />
         <About data={data.about} owner={data.owner} />
         <Contact data={data.contact} />
       </main>

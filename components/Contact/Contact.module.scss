@@ -1,6 +1,6 @@
 @use "@/styles/tokens" as *;
 @use "@/styles/mixins" as *;
-.section { padding: var(--space-7) 20px; background: var(--lumen); color: var(--ink); }
+.section { padding: var(--space-7) 20px; background: #c1a575; color: var(--ink); }
 .section > div { max-width: 1440px; margin: auto; }
 .eyebrow { margin: 0 0 18px; font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; }
 .section h2 { max-width: 900px; margin: 0 0 26px; font-size: clamp(2.3rem, 8vw, 6.5rem); }

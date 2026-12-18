@@ -6,7 +6,7 @@
     "title": "LUMEN | Alex Morgan",
     "description": "Visual-first creative portfolio by Alex Morgan.",
     "url": "https://lumen-portfolio.example",
-    "themeColor": "#0A0A0C",
+    "themeColor": "#171612",
     "ogImage": "/opengraph-image",
     "iconColor": "#FFC93C",
     "language": "en"
@@ -14,9 +14,10 @@
   "owner": { "name": "Alex Morgan", "role": "Photographer & Art Director", "location": "Brooklyn, New York" },
   "nav": {
     "links": [
-      { "label": "Work", "href": "#work" },
-      { "label": "About", "href": "#about" },
-      { "label": "Contact", "href": "#contact" }
+      { "label": "Work", "href": "/#work" },
+      { "label": "Gallery", "href": "/gallery" },
+      { "label": "About", "href": "/#about" },
+      { "label": "Contact", "href": "/#contact" }
     ],
     "navigationLabel": "Main navigation",
     "siteNameLabel": "LUMEN home",
@@ -48,13 +49,37 @@
     ]
   },
   "featured": {
-    "eyebrow": "The shortlist",
-    "sectionTitle": "In focus",
+    "eyebrow": "Selected projects · 01—04",
+    "sectionTitle": "Creative gallery",
     "items": [
       { "number": "01", "title": "Neon", "image": { "src": "https://picsum.photos/seed/lumen-01/1200/800", "alt": "Portrait in vivid neon light" }, "projectId": 1 },
       { "number": "02", "title": "Silence", "image": { "src": "https://picsum.photos/seed/lumen-02/1200/800", "alt": "Minimal modern building beneath a pale sky" }, "projectId": 2 },
       { "number": "03", "title": "Drift", "image": { "src": "https://picsum.photos/seed/lumen-03/1200/800", "alt": "Abstract motion and shadow on a sculptural surface" }, "projectId": 3 },
       { "number": "04", "title": "Afterglow", "image": { "src": "https://picsum.photos/seed/lumen-04/1200/800", "alt": "Warm evening light across a city rooftop" }, "projectId": 4 }
+    ]
+  },
+  "gallery": {
+    "eyebrow": "The visual archive",
+    "sectionTitle": "A world in frames",
+    "description": "Selected images, campaigns, and moving studies. Filter by discipline, then open any frame to explore.",
+    "imageHint": "For local files, put images in public/images and use /images/filename.ext",
+    "homeSelection": ["photo-neon", "campaign-silence", "photo-afterglow"],
+    "categories": [
+      { "name": "Photography", "items": [
+        { "id": "photo-neon", "title": "Neon", "caption": "Color after dark", "alt": "Portrait in vivid neon light", "src": "https://picsum.photos/seed/lumen-01/900/1200" },
+        { "id": "photo-afterglow", "title": "Afterglow", "caption": "The last light of day", "alt": "Warm evening light across a city rooftop", "src": "https://picsum.photos/seed/lumen-04/1000/1300" },
+        { "id": "photo-blue-hour", "title": "Blue hour", "caption": "Between day and night", "alt": "A lone figure on a blue city street at dusk", "src": "https://picsum.photos/seed/lumen-06/900/1200" },
+        { "id": "photo-open-air", "title": "Open air", "caption": "A wider point of view", "alt": "Open landscape framed by dramatic clouds", "src": "https://picsum.photos/seed/lumen-09/1000/1300" }
+      ] },
+      { "name": "Campaign", "items": [
+        { "id": "campaign-silence", "title": "Silence", "caption": "A study in stillness", "alt": "Minimal modern building beneath a pale sky", "src": "https://picsum.photos/seed/lumen-02/1200/850" },
+        { "id": "campaign-form", "title": "Form", "caption": "Objects with presence", "alt": "Sculptural product photographed against a clean backdrop", "src": "https://picsum.photos/seed/lumen-05/1200/900" },
+        { "id": "campaign-still-life", "title": "Still life", "caption": "Everyday, reconsidered", "alt": "Thoughtfully composed still life with natural textures", "src": "https://picsum.photos/seed/lumen-08/1000/1000" }
+      ] },
+      { "name": "Moving image", "items": [
+        { "id": "motion-drift", "title": "Drift", "caption": "Motion in quiet places", "alt": "Abstract motion and shadow on a sculptural surface", "src": "https://picsum.photos/seed/lumen-03/1000/1000" },
+        { "id": "motion-pulse", "title": "Pulse", "caption": "Light in motion", "alt": "Close detail of a rhythmic light installation", "src": "https://picsum.photos/seed/lumen-07/1200/850" }
+      ] }
     ]
   },
   "about": {
@@ -65,7 +90,8 @@
     "stats": [
       { "value": 12, "suffix": "+", "label": "Years looking" },
       { "value": 86, "suffix": "", "label": "Projects made" },
-      { "value": 24, "suffix": "", "label": "Places explored" }
+      { "value": 24, "suffix": "", "label": "Places explored" },
+      { "value": 4, "suffix": "", "label": "Creative disciplines" }
     ]
   },
   "contact": {

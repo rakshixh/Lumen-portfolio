@@ -2,10 +2,8 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import Image from "next/image";
 import useLockBodyScroll from "@/hooks/useLockBodyScroll";
 import useSwipe from "@/hooks/useSwipe";
-import Icons from "@/components/Icons/Icons";
 import styles from "./Lightbox.module.scss";
 
 export default function Lightbox({ project, projects = [], labels, onClose, onChange }) {
@@ -41,14 +39,15 @@ export default function Lightbox({ project, projects = [], labels, onClose, onCh
   const swipe = useSwipe({ onLeft: () => move(1), onRight: () => move(-1), onDown: onClose });
   if (!project || !mounted || typeof document === "undefined") return null;
   const image = project.image ?? {};
+  const projectIndex = Math.max(0, projects.findIndex((entry) => entry.id === project.id));
   return createPortal(
     <div className={styles.backdrop} onMouseDown={(event) => { if (event.target === event.currentTarget) onClose(); }}>
       <section ref={dialog} className={styles.dialog} role="dialog" aria-modal="true" aria-label={[project.title, project.category].filter(Boolean).join(", ")} tabIndex={-1} {...swipe}>
         {labels?.closeLabel && <button className={`${styles.control} ${styles.close}`} type="button" onClick={onClose} aria-label={labels.closeLabel}><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" /></svg></button>}
         {labels?.prevLabel && <button className={`${styles.control} ${styles.previous}`} type="button" onClick={() => move(-1)} aria-label={labels.prevLabel} disabled={projects.length < 2}><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6" /></svg></button>}
-        <div className={styles.frame}>{image.src && <Image src={image.src} alt={image.alt ?? ""} fill sizes="(min-width: 1024px) 86vw, 100vw" priority />}</div>
+        <div className={styles.frame}>{image.src && <img src={image.src} alt={image.alt ?? ""} />}</div>
         {labels?.nextLabel && <button className={`${styles.control} ${styles.next}`} type="button" onClick={() => move(1)} aria-label={labels.nextLabel} disabled={projects.length < 2}><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" /></svg></button>}
-        <div className={styles.caption}><h2>{project.title}</h2><p>{project.caption ?? project.category}</p><span><Icons name="arrow" /></span></div>
+        <div className={styles.caption}><div><h2>{project.title}</h2><p>{project.description ?? project.caption ?? ""}</p></div><span className={styles.counter}>{String(projectIndex + 1).padStart(2, "0")} / {String(projects.length).padStart(2, "0")}</span></div>
       </section>
     </div>,
     document.body,

@@ -1,13 +1,22 @@
 @use "@/styles/tokens" as *;
 @use "@/styles/mixins" as *;
-.hero { position: relative; display: flex; min-height: 100vh; min-height: 100svh; overflow: hidden; align-items: center; padding: 100px 6vw 84px; background: var(--ink); }
-.image { object-fit: cover; object-position: center; }
-.shade { position: absolute; inset: 0; background: color-mix(in srgb, var(--ink) 42%, transparent); }
+.hero { position: relative; display: flex; min-height: 92vh; min-height: 92svh; overflow: hidden; align-items: center; padding: 110px 8vw 100px; color: var(--paper); background: radial-gradient(ellipse at 76% 42%, #554532 0, #27251f 22%, #171612 62%); }
+.shade { position: absolute; inset: 0; opacity:.25; background: repeating-linear-gradient(115deg, transparent 0 80px, #fff1 81px, transparent 82px 160px); }
+.orbit { position:absolute; right:8vw; top:50%; width:min(43vw,590px); aspect-ratio:1; transform:translateY(-50%); border:1px solid #c8a96a55; border-radius:50%; animation: orbit-drift 14s ease-in-out infinite; }
+.orbit:before,.orbit:after { position:absolute; inset:9%; border:1px solid #c8a96a55; border-radius:50%; content:""; }
+.orbit:after { inset:25%; background:radial-gradient(circle at 38% 35%,#f2d9a5,#9c7746 45%,#332c20 75%); box-shadow:0 0 90px #c59b5c55; animation: planet-glow 5s ease-in-out infinite alternate; }
+.orbit span { position:absolute; z-index:1; inset:50% auto auto 50%; width:1px; height:100%; background:#c8a96a55; transform:translate(-50%,-50%) rotate(45deg); }
+.orbit span:nth-child(2){transform:translate(-50%,-50%) rotate(-45deg)}
+.orbit span:nth-child(3){inset:50% auto auto 50%;height:1px;width:100%;transform:translate(-50%,-50%)}
 .content { position: relative; z-index: 1; width: 100%; max-width: 1600px; margin: auto; }
 .kicker { margin: 0 0 18px 8px; font-size: .85rem; letter-spacing: .14em; text-transform: uppercase; }
-.title { max-width: 100%; margin: 0; overflow-wrap: anywhere; font-size: clamp(3.5rem, 14vw, 12rem); line-height: .82; }
+.title { max-width: 100%; margin: 0; overflow-wrap: anywhere; font-size: clamp(4rem, 15vw, 13rem); line-height: .78; letter-spacing:-.09em; }
 .cue { position: absolute; z-index: 1; bottom: max(28px, env(safe-area-inset-bottom)); left: 6vw; display: flex; min-height: 48px; align-items: center; gap: 12px; color: var(--paper); font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; }
 .cue span { width: 1px; height: 28px; background: var(--lumen); }
 @include breakpoint(768px) { .hero { padding-inline: 9vw; } .cue { left: 9vw; } }
+@media(max-width:700px){.hero{min-height:88svh}.orbit{width:78vw;right:-17vw;top:59%;opacity:.65}.content{z-index:2}.kicker{font-size:.7rem}.title{font-size:clamp(4rem,22vw,8rem)}}
 @include reduced-motion { .cue span { animation: cue 1.8s ease-in-out infinite alternate; } }
 @keyframes cue { to { transform: scaleY(.55); transform-origin: top; } }
+@keyframes orbit-drift { 50% { transform:translateY(calc(-50% - 9px)) rotate(5deg); } }
+@keyframes planet-glow { to { box-shadow:0 0 130px #d8b87899; filter:brightness(1.18); } }
+@media(prefers-reduced-motion:reduce){.orbit,.orbit:after,.cue span{animation:none}}

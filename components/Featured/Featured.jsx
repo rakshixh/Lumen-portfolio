@@ -1,7 +1,6 @@
 "use client";
 
 import { useRef } from "react";
-import Image from "next/image";
 import Reveal from "@/components/Reveal/Reveal";
 import useReducedMotion from "@/hooks/useReducedMotion";
 import styles from "./Featured.module.scss";
@@ -24,7 +23,7 @@ export default function Featured({ data, projects = [], onOpen, labels }) {
         {items.map((item) => {
           const project = projects.find((entry) => entry?.id === item.projectId);
           return <button className={styles.card} key={`${item.number}-${item.projectId}`} type="button" onClick={() => onOpen(project)} aria-label={[item.title, labels?.openLabel].filter(Boolean).join(" — ")}>
-            <span className={styles.image}>{<Image src={item.image.src} alt={item.image.alt ?? ""} fill sizes="(min-width: 768px) 72vw, 88vw" />}</span>
+            <span className={styles.image} aria-hidden="true"><i/><i/><i/></span>
             <span className={styles.caption}><span className={`${styles.number} display`}>{item.number}</span><span className={styles.title}>{item.title}</span></span>
           </button>;
         })}

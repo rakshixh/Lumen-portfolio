@@ -1,14 +1,14 @@
-import Image from "next/image";
 import styles from "./WorkTile.module.scss";
 
 export default function WorkTile({ project, onOpen }) {
-  const image = project?.image;
-  if (!project?.title || !project.category || !image?.src || !image.alt) return null;
+  if (!project?.title || !project.category) return null;
+  const tone = (project.id - 1) % 6;
   return (
     <figure className={styles.tile}>
-      <button type="button" className={styles.imageWrap} style={{ "--tile-ratio": `${image.width ?? 1000} / ${image.height ?? 1200}` }} onClick={() => onOpen(project)} aria-label={[project.title, project.category, project.caption].filter(Boolean).join(" — ")}>
-        <Image src={image.src} alt={image.alt} width={image.width ?? 1000} height={image.height ?? 1200} sizes="(min-width: 1440px) 25vw, (min-width: 1024px) 33vw, 50vw" />
+      <button type="button" className={`${styles.imageWrap} ${styles[`tone${tone}`]}`} onClick={() => onOpen(project)} aria-label={[project.title, project.category, project.caption].filter(Boolean).join(" — ")}>
+        <span className={styles.art} aria-hidden="true"><i/><i/><i/></span>
         <span className={styles.overlay} aria-hidden="true"><span className={styles.title}>{project.title}</span><span className={styles.category}>{project.category}</span></span>
+        <span className={styles.index}>{String(project.id).padStart(2,"0")}</span>
       </button>
       <figcaption className={styles.caption}><span>{project.title}</span><span>{project.category}</span></figcaption>
     </figure>
