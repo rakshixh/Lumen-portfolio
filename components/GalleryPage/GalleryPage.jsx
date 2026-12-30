@@ -18,7 +18,6 @@ export default function GalleryPage({ data, projects, labels }) {
   return (
     <main id="main" className={styles.page}>
       <section className={styles.intro}>
-        <p className={styles.eyebrow}>{data.eyebrow}</p>
         <div className={styles.headlineRow}>
           <h1>{data.title}</h1>
           <span className={styles.count}>{pad(visible.length)} <i>/ {pad(projects.length)}</i></span>
@@ -34,6 +33,7 @@ export default function GalleryPage({ data, projects, labels }) {
           <span className={styles.image}>
             <Image src={project.image.src} alt={project.image.alt} width={project.image.width} height={project.image.height} sizes="(min-width: 1400px) 24vw, (min-width: 1000px) 30vw, 46vw" loading={index < 3 ? "eager" : "lazy"} />
           </span>
+          <span className={styles.caption}><span>{project.title}</span><span>{project.category}</span></span>
         </button>)}
       </section>
       <Lightbox project={selected} projects={visible} labels={labels} onClose={close} onChange={setSelected} />

@@ -1,6 +1,6 @@
 # LUMEN
 
-A free, open-source portfolio template built with Next.js, plain JavaScript and SCSS Modules. All content lives in one file.
+A free, open-source portfolio template with an interactive 3D opening and full-width photography. Built with Next.js, Three.js, plain JavaScript and SCSS Modules. All content lives in one file.
 
 ## Start
 
@@ -28,18 +28,30 @@ Please fix data/data.json:
 | `theme` | Colours, as six-digit hex values. `accentText` is used for small text, so keep it dark enough to read on `paper`. |
 | `owner` | Your name, role and location. |
 | `nav` | Menu links and labels. |
-| `hero` | Opening title, subtitle and image. Set `image` to `null` for a text-only opening. |
+| `hero` | Opening title, subtitle, 3D `object` and background `image`. Set either to `null` to leave it out. |
+| `intro` | The large statement after the opening, or `null`. |
 | `projects` | All your work. Projects with `featured: true` also appear on the home page. |
 | `selectedWork`, `gallery` | Headings and labels around your projects. Gallery filters are made from the project categories. |
 | `about` | Bio, portrait, button and stats. `portrait` and `button` can be `null`; `stats` can be `[]`. |
-| `contact` | Email and social links. Icons: `instagram`, `behance`, `linkedin`, `github`, `x`, `youtube`, `dribbble`, `email`. Other names show a link icon. |
+| `contact` | Email and social links. Any site works. |
 | `footer`, `lightbox` | Footer text and image-viewer labels. |
 
 ### Images
 
 Put files in `public/images` and refer to them as `/images/my-photo.jpg`. You can also use an `https://` address. Every image needs `alt` text that describes it, and project images need their `width` and `height` in pixels. Images are resized and compressed automatically.
 
+WebP files keep the project small.
+
 Restart `npm run dev` after using an image from a new website.
+
+### The 3D object
+
+Use any `.glb` model:
+
+1. Put it in `public/models` and set `hero.object.model` to its path. It is centred and scaled for you. Keep it under about 1 MB, and avoid Draco or Meshopt compression.
+2. Set `hero.object.poster` to a square image of it with a transparent background. Visitors see this first, and it stays in place for people who prefer reduced motion or whose device cannot show 3D.
+
+`hero.object.lighting` is a small `.hdr` file that provides reflections. The included one suits most objects.
 
 ## Check and publish
 
@@ -53,4 +65,4 @@ Security headers are set in `next.config.mjs`. If you add an outside script, vid
 
 ## Licence
 
-The code is under the [MIT licence](./LICENSE). The Inter and Space Grotesk fonts are under the SIL Open Font License; their licence files are in `public/fonts`.
+The code is under the [MIT licence](./LICENSE). All sample photos and 3D files are public domain (CC0); [CREDITS.md](./CREDITS.md) lists every source. The Inter font is under the SIL Open Font License, included in `public/fonts`.

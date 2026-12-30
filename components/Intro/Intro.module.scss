@@ -1,0 +1,9 @@
+.section { padding: clamp(120px, 22vw, 340px) var(--gutter); color: var(--paper); background: var(--ink); }
+.text { max-width: 21em; margin: 0; font-size: clamp(1.9rem, 4.9vw, 5.4rem); font-weight: 500; letter-spacing: -.045em; line-height: 1.04; text-wrap: balance; }
+/* Lights the words up as they scroll past; browsers without support show plain text. */
+@supports (animation-timeline: view()) and (background-clip: text) {
+  @media (prefers-reduced-motion: no-preference) {
+    .text { color: transparent; background: linear-gradient(var(--paper) 0 0) no-repeat 0 0 / 100% 0%, color-mix(in srgb, var(--paper) 26%, var(--ink)); background-clip: text; animation: light linear both; animation-timeline: view(); animation-range: entry 60% cover 58%; }
+  }
+}
+@keyframes light { to { background-size: 100% 100%, auto; } }

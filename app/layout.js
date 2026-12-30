@@ -5,7 +5,6 @@ import { themeVariables } from "@/lib/theme";
 import "./globals.scss";
 
 const inter = localFont({ src: "../public/fonts/inter-latin-variable.woff2", variable: "--font-inter", display: "swap", weight: "100 900" });
-const space = localFont({ src: "../public/fonts/space-grotesk-latin-variable.woff2", variable: "--font-space", display: "swap", weight: "300 700" });
 
 export function generateMetadata() {
   const { site } = getData();
@@ -26,7 +25,7 @@ export function generateViewport() {
 export default function RootLayout({ children }) {
   const { site, theme } = getData();
   return (
-    <html lang={site.language} className={`${inter.variable} ${space.variable}`} style={themeVariables(theme)}>
+    <html lang={site.language} className={inter.variable} style={themeVariables(theme)}>
       <body>{children}<Cursor /></body>
     </html>
   );
