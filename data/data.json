@@ -7,6 +7,7 @@
     "url": "https://lumen-creative-portfolio.vercel.app",
     "language": "en",
     "icon": "/images/icon.png",
+    "customCursor": true,
     "socialImage": null
   },
   "theme": {

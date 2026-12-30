@@ -28,7 +28,7 @@ export default function RootLayout({ children }) {
   const { site, theme } = getData();
   return (
     <html lang={site.language} className={inter.variable} style={themeVariables(theme)}>
-      <body>{children}<Cursor /></body>
+      <body>{children}{site.customCursor && <Cursor />}</body>
     </html>
   );
 }

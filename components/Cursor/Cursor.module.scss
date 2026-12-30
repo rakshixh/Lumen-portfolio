@@ -1,6 +1,11 @@
-@use "@/styles/mixins" as *;
-.cursor { position: fixed; z-index: 60; inset: 0; opacity: 0; pointer-events: none; }
-.dot, .ring { position: absolute; top: -4px; left: -4px; border-radius: 50%; }
-.dot { width: 8px; height: 8px; background: var(--lumen); }
-.ring { width: 30px; height: 30px; margin: -11px 0 0 -11px; border: 1px solid var(--lumen); opacity: .7; }
-@include motion-allowed { .ring { transition: width .2s ease, height .2s ease, margin .2s ease; } .grow { width: 48px; height: 48px; margin: -20px 0 0 -20px; } }
+// White with "difference" turns into the opposite of whatever is behind it, so it shows on any photo or colour.
+.cursor { position: fixed; z-index: 1000; inset: 0; overflow: hidden; color: #fff; opacity: 0; pointer-events: none; mix-blend-mode: difference; transition: opacity .2s; }
+.cursor[data-visible] { opacity: 1; }
+.dot, .corner { position: absolute; top: 0; left: 0; width: 0; height: 0; }
+.dot::before { position: absolute; top: -4px; left: -4px; box-sizing: border-box; width: 8px; height: 8px; border: 4px solid; border-radius: 50%; content: ""; transition: transform .25s ease, border-width .25s ease; }
+.corner::before { position: absolute; top: 0; left: 0; box-sizing: border-box; width: 9px; height: 9px; border: solid; border-width: 2px 0 0 2px; content: ""; transition: width .25s ease, height .25s ease; }
+.cursor[data-locked="photo"] .dot::before { border-width: 1px; transform: scale(1.75); }
+.cursor[data-locked="photo"] .corner::before { width: 16px; height: 16px; }
+// Small enough to leave the words of a link readable.
+.cursor[data-locked="link"] .dot::before { transform: scale(.5); }
+.cursor[data-pressed] .dot::before { border-width: 4px; transform: scale(.6); }
