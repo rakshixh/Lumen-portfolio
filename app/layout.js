@@ -27,7 +27,7 @@ export function generateViewport() {
 export default function RootLayout({ children }) {
   const { site, theme } = getData();
   return (
-    <html lang={site.language} className={inter.variable} style={themeVariables(theme)}>
+    <html lang={site.language} data-scroll-behavior="smooth" className={inter.variable} style={themeVariables(theme)}>
       <body>{children}{site.customCursor && <Cursor />}</body>
     </html>
   );
