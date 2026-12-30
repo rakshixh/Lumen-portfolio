@@ -27,7 +27,7 @@ test("duplicate project ids are reported", () => {
 });
 
 test("unsafe links and images are rejected", () => {
-  for (const url of ["javascript:alert(1)", "data:text/html,x", "http://example.com", "//example.com"]) {
+  for (const url of ["javascript:alert(1)", "data:text/html,x", "http://example.com", "//example.com", "/\\example.com", "/\t/example.com", "https://user:secret@example.com"]) {
     assert.match(problem((content) => { content.contact.socials[0].url = url; }), /https/, url);
     assert.match(problem((content) => { content.nav.links[0].href = url; }), /must start with/, url);
     assert.match(problem((content) => { content.projects[0].image.src = url; }), /must be a file/, url);

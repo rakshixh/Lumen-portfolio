@@ -39,6 +39,9 @@ export default function HeroObject({ data }) {
         if (width && height) scene.resize(width, height);
       });
       const onPointer = (event) => scene.setPointer((event.clientX / window.innerWidth) * 2 - 1, 1 - (event.clientY / window.innerHeight) * 2);
+      // Browsers can take the graphics card back, for example after a phone sleeps.
+      const onContextLost = () => setReady(false);
+      const onContextRestored = () => setReady(true);
       const onScroll = () => scene.setProgress(Math.min(window.scrollY / window.innerHeight, 1));
 
       visibility.observe(element);
@@ -46,6 +49,8 @@ export default function HeroObject({ data }) {
       window.addEventListener("pointermove", onPointer, { passive: true });
       window.addEventListener("scroll", onScroll, { passive: true });
       document.addEventListener("visibilitychange", updateRunning);
+      element.addEventListener("webglcontextlost", onContextLost, true);
+      element.addEventListener("webglcontextrestored", onContextRestored, true);
       onScroll();
       updateRunning();
       setReady(true);
@@ -55,6 +60,8 @@ export default function HeroObject({ data }) {
         window.removeEventListener("pointermove", onPointer);
         window.removeEventListener("scroll", onScroll);
         document.removeEventListener("visibilitychange", updateRunning);
+        element.removeEventListener("webglcontextlost", onContextLost, true);
+        element.removeEventListener("webglcontextrestored", onContextRestored, true);
         scene.dispose();
       });
     };

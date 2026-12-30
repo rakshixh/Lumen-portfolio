@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 
-export default function useInView(options = {}) {
+export default function useInView() {
   const ref = useRef(null);
   const [visible, setVisible] = useState(false);
 
@@ -13,10 +13,10 @@ export default function useInView(options = {}) {
         setVisible(true);
         observer.disconnect();
       }
-    }, { threshold: options.threshold ?? 0.15, rootMargin: options.rootMargin });
+    }, { threshold: 0.15 });
     observer.observe(ref.current);
     return () => observer.disconnect();
-  }, [visible, options.rootMargin, options.threshold]);
+  }, [visible]);
 
   return [ref, visible];
 }

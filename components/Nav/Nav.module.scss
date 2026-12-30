@@ -1,4 +1,3 @@
-@use "@/styles/tokens" as *;
 @use "@/styles/mixins" as *;
 
 .header { position: fixed; z-index: var(--nav-z); inset: 0 0 auto; padding: 0 var(--gutter); color:var(--paper); transition:background .25s,color .25s,transform .4s var(--ease); }
@@ -26,4 +25,4 @@
   .links a { display:block;padding:0;border:0;font-size: 1rem; font-weight: 500; letter-spacing: -.011em; }
     .menuOpen .toggle { color:inherit; border-color:transparent;background:transparent; }
 }
-@include reduced-motion { .toggle span, .links { transition: background .25s ease, transform .2s ease, opacity .2s ease, visibility .2s; } }
+@include motion-allowed { .toggle span, .links { transition: background .25s ease, transform .2s ease, opacity .2s ease, visibility .2s; } }

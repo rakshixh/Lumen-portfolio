@@ -1,0 +1,33 @@
+name: Bug report
+description: Something does not work as it should
+labels: [bug]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What went wrong?
+      description: Say what you did, what you expected and what happened. Screenshots help.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we see it ourselves?
+      placeholder: |
+        1. Open the gallery
+        2. ...
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Browser and device
+      placeholder: Chrome on Windows 11, Safari on iPhone 15
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Error messages
+      description: From the terminal or browser console. Remove anything private first.
+      render: text
