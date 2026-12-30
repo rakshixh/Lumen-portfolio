@@ -1,6 +1,7 @@
 import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { listImages, listModels, parseContent } from "./lib/content-schema.mjs";
+import { remoteImagePatterns, securityHeaders } from "./lib/security.mjs";
 
 const root = import.meta.dirname;
 const content = parseContent(
@@ -17,29 +18,7 @@ if (missing.length) {
   );
 }
 
-const imageHosts = [
-  ...new Set(
-    images
-      .filter((src) => src.startsWith("https:"))
-      .map((src) => new URL(src).hostname),
-  ),
-];
 const isDev = process.env.NODE_ENV === "development";
-
-// Pages are prerendered, so Next.js inline scripts cannot carry a per-request nonce.
-const contentSecurityPolicy = [
-  "default-src 'self'",
-  `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ""}`,
-  "style-src 'self' 'unsafe-inline'",
-  "img-src 'self' data: blob:",
-  "font-src 'self'",
-  // blob: lets the 3D loader read the textures packed inside a model.
-  `connect-src 'self' blob:${isDev ? " ws:" : ""}`,
-  "object-src 'none'",
-  "base-uri 'self'",
-  "form-action 'self'",
-  "frame-ancestors 'none'",
-].join("; ");
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
@@ -48,25 +27,13 @@ const nextConfig = {
   experimental: { agentUpgrade: false },
   images: {
     formats: ["image/avif", "image/webp"],
-    remotePatterns: imageHosts.map((hostname) => ({
-      protocol: "https",
-      hostname,
-    })),
+    remotePatterns: remoteImagePatterns(images, isDev),
   },
   async headers() {
     return [
       {
         source: "/:path*",
-        headers: [
-          { key: "Content-Security-Policy", value: contentSecurityPolicy },
-          { key: "X-Content-Type-Options", value: "nosniff" },
-          { key: "X-Frame-Options", value: "DENY" },
-          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
-          {
-            key: "Permissions-Policy",
-            value: "camera=(), microphone=(), geolocation=()",
-          },
-        ],
+        headers: securityHeaders(isDev),
       },
       {
         source: "/models/:path*",
