@@ -17,6 +17,19 @@ npm run dev
 
 Open `http://localhost:3000`.
 
+### Or run it with Docker
+
+No Node.js needed, only [Docker](https://docs.docker.com/get-started/get-docker/):
+
+```bash
+docker build -t lumen .
+docker run --rm -p 3000:3000 lumen
+```
+
+Open `http://localhost:3000`, and press `Ctrl + C` to stop. This runs the finished site, so build it again after changing anything.
+
+The image is about 10 MB: nginx and the finished files, nothing else. Photos are not resized for each device here, so keep them small.
+
 ## Make it yours
 
 Edit [`data/data.json`](./data/data.json). It holds every word, image, link and colour on the site. If something is wrong, the site stops with a message that says what to fix, for example:
@@ -83,6 +96,7 @@ The `.github` folder, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md` and `SECURITY.md` 
 | `components` | Page sections, each with its own styles |
 | `lib` | Content checks, security rules and the 3D scene |
 | `tests` | Automatic tests |
+| `docker` | Settings for the Docker image |
 
 ## Contribute
 

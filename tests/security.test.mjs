@@ -27,6 +27,11 @@ test("development-only permissions stay out of the published policy", () => {
   assert.doesNotMatch(contentSecurityPolicy(false), /'unsafe-eval'|ws:/);
 });
 
+test("hosting without the image optimiser allows only the listed image sites", () => {
+  assert.match(contentSecurityPolicy(false), /img-src 'self' data: blob:;/);
+  assert.match(contentSecurityPolicy(false, ["https://example.com"]), /img-src 'self' data: blob: https:\/\/example\.com;/);
+});
+
 test("the main protections are always sent", () => {
   const headers = Object.fromEntries(securityHeaders(false).map(({ key, value }) => [key, value]));
   assert.equal(headers["X-Content-Type-Options"], "nosniff");
