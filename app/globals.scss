@@ -1,0 +1,12 @@
+@use "@/styles/tokens" as *;
+@use "@/styles/mixins" as *;
+@use "@/styles/reset";
+@use "@/styles/typography";
+
+@include root-properties;
+html { background: var(--paper); }
+body { color: var(--ink); background: var(--paper); }
+::selection { color: var(--paper); background: var(--lumen); }
+@include reduced-motion { html { scroll-behavior: smooth; } }
+
+:focus-visible { outline: 2px solid var(--lumen); outline-offset: 4px; }
