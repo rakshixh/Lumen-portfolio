@@ -17,6 +17,18 @@ npm run dev
 
 Open `http://localhost:3000`.
 
+### Or run it with Docker
+
+No Node.js needed, only [Docker](https://docs.docker.com/get-started/get-docker/):
+
+```bash
+docker compose up --build
+```
+
+Open `http://localhost:3000`, and press `Ctrl + C` to stop. This runs the finished site, so run the command again after changing anything. If port 3000 is taken, set another one with `PORT=8080` in a file called `.env`.
+
+The image is about 10 MB: nginx and the finished files, nothing else. Photos are not resized for each device here, so keep them small.
+
 ## Make it yours
 
 Edit [`data/data.json`](./data/data.json). It holds every word, image, link and colour on the site. If something is wrong, the site stops with a message that says what to fix, for example:
@@ -28,7 +40,7 @@ Please fix data/data.json:
 
 | Section | What it controls |
 | --- | --- |
-| `site` | Site name, page title, description, web address and language. `socialImage` is the link-preview picture; `null` generates one for you. |
+| `site` | Site name, page title, description, web address and language. `icon` is the small browser-tab picture, a square PNG; `null` uses the first letter of your site name. `customCursor` turns the camera-style mouse pointer on or off. `socialImage` is the link-preview picture; `null` generates one for you. |
 | `theme` | Colours, as six-digit hex values. `accentText` is used for small text, so keep it dark enough to read on `paper`. |
 | `owner` | Your name, role and location. |
 | `nav` | Menu links and labels. |
@@ -37,7 +49,7 @@ Please fix data/data.json:
 | `projects` | All your work. Projects with `featured: true` also appear on the home page. |
 | `selectedWork`, `gallery` | Headings and labels around your projects. Gallery filters are made from the project categories. |
 | `about` | Bio, portrait, button and stats. `portrait` and `button` can be `null`; `stats` can be `[]`. |
-| `contact` | Email and social links. Any site works. |
+| `contact` | Email, which can be `null`, and social links. Any site works. |
 | `footer`, `lightbox` | Footer text and image-viewer labels. |
 
 ### Images
@@ -46,14 +58,18 @@ Put files in `public/images` and refer to them as `/images/my-photo.jpg`. You ca
 
 WebP files keep the project small.
 
+When you replace a picture on a published site, give the new file a new name. Otherwise visitors may see the old one for a few hours.
+
 Restart `npm run dev` after using an image from a new website. The published site only loads the exact outside images listed in `data/data.json`.
 
 ### The 3D object
 
 Use any `.glb` model:
 
-1. Put it in `public/models` and set `hero.object.model` to its path. It is centred and scaled for you. Keep it under about 1 MB, and avoid Draco or Meshopt compression.
-2. Set `hero.object.poster` to a square image of it with a transparent background. Visitors see this first, and it stays in place for people who prefer reduced motion or whose device cannot show 3D.
+1. Put it in `public/models` and set `hero.object.model` to its path. It is centred and scaled for you. Keep it to about 1 MB, and avoid Draco or Meshopt compression.
+2. Set `hero.object.poster` to an image of it with a transparent background. Visitors see this first, and it stays in place for people who prefer reduced motion or whose device cannot show 3D.
+
+If the model has an animation, its first one plays as visitors scroll, like the camera coming apart here. Any other model turns and moves closer instead. `hero.object.scrollScreens` sets how long that takes: `3.5` means three and a half screens of scrolling, and `1` suits a model without animation.
 
 `hero.object.lighting` is a small `.hdr` file that provides reflections. The included one suits most objects.
 
@@ -79,6 +95,7 @@ The `.github` folder, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md` and `SECURITY.md` 
 | `components` | Page sections, each with its own styles |
 | `lib` | Content checks, security rules and the 3D scene |
 | `tests` | Automatic tests |
+| `docker` | Settings for the Docker image |
 
 ## Contribute
 

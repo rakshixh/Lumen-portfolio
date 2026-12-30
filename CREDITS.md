@@ -2,26 +2,30 @@
 
 Every sample photo and 3D file in this template is under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/): you can use, change and share them, including commercially, without asking or giving credit. They are listed here so anyone can check. Files were resized and compressed for the web.
 
-CC0 covers the photographers' and scanners' rights. If you use the photos of recognisable buildings or artworks to advertise a product, check the local rules first.
+CC0 covers the photographers' and scanners' rights. If you use photos of people or recognisable products to advertise something, check the local rules first.
 
 ## 3D
 
 | File | Original | Author | Source |
 | --- | --- | --- | --- |
-| `public/models/marble-bust.glb`, `public/images/marble-bust.webp` | Marble Bust 01 | Rico Cilliers | [Poly Haven](https://polyhaven.com/a/marble_bust_01) |
+| `public/models/camera.glb`, `public/images/camera-still.webp` | Camera 01 | Rajil Jose Macatangay | [Poly Haven](https://polyhaven.com/a/Camera_01) |
 | `public/models/studio.hdr` | Studio Small 09 | Sergej Majboroda | [Poly Haven](https://polyhaven.com/a/studio_small_09) |
+
+The camera was changed for this template: brand names were removed, the strap was left out, the lens was separated into its parts and the scroll animation was added.
 
 ## Photos
 
 | File | Photographer | Source |
 | --- | --- | --- |
-| `public/images/repose.webp` | Bob Richards | [StockSnap HFYMJGFU84](https://stocksnap.io/photo/marble-statue-HFYMJGFU84) |
-| `public/images/embrace.webp` | Joe deSousa | [StockSnap 2GPG4GIYD8](https://stocksnap.io/photo/marble-statue-2GPG4GIYD8) |
-| `public/images/seraph.webp` | Bob Richards | [StockSnap XCJOGUFV82](https://stocksnap.io/photo/marble-statue-XCJOGUFV82) |
-| `public/images/shell.webp` | The Building Envelope | [StockSnap HG60MUP3GG](https://stocksnap.io/photo/abstract-building-HG60MUP3GG) |
-| `public/images/arcade.webp` | The Building Envelope | [StockSnap FQUGJE8KNN](https://stocksnap.io/photo/abstract-building-FQUGJE8KNN) |
-| `public/images/helix.webp` | Ludde Lorentz | [StockSnap COJQ6XJU0V](https://stocksnap.io/photo/spiral-staircase-COJQ6XJU0V) |
-| `public/images/threshold.webp` | Matt Bango | [StockSnap HRFCE1Y4MY](https://stocksnap.io/photo/staircase-interior-HRFCE1Y4MY) |
+| `public/images/glass.webp` | Altered Reality | [StockSnap FUL7CILDYQ](https://stocksnap.io/photo/camera-lens-FUL7CILDYQ) |
+| `public/images/icon.png` (cropped, straightened and brightened) | Altered Reality | [StockSnap FUL7CILDYQ](https://stocksnap.io/photo/camera-lens-FUL7CILDYQ) |
+| `public/images/vigil.webp` | Zukiman Mohamad | [StockSnap UEFE1HBGCT](https://stocksnap.io/photo/yellow-sunset-UEFE1HBGCT) |
+| `public/images/last-frame.webp` | Biel Morro | [StockSnap ZI9YW86PSR](https://stocksnap.io/photo/camera-dslr-ZI9YW86PSR) |
+| `public/images/afterglow.webp` | Mohamed Nohassi | [StockSnap O0FISPZH7K](https://stocksnap.io/photo/people-man-O0FISPZH7K) |
+| `public/images/valley-road.webp` | Travel Adventures | [StockSnap MLIWJ3HDG0](https://stocksnap.io/photo/photographer-valley-MLIWJ3HDG0) |
+| `public/images/negatives.webp` | Travel Adventures | [StockSnap IW3RKED32W](https://stocksnap.io/photo/vintage-film-IW3RKED32W) |
+| `public/images/above-the-clouds.webp` | Free Nature Stock | [StockSnap NU4T8BJ9XB](https://stocksnap.io/photo/camera-silhouette-NU4T8BJ9XB) |
+| `public/images/shoreline.webp` | Pok Rie | [StockSnap OB4R785JLM](https://stocksnap.io/photo/silhouette-sea-OB4R785JLM) |
 
 ## Software and font
 

@@ -1,0 +1,12 @@
+# Builds and runs the site: docker compose up --build
+services:
+  site:
+    build: .
+    image: lumen
+    ports:
+      - "${PORT:-3000}:3000"
+    # The site only needs to read its own files.
+    read_only: true
+    tmpfs: /tmp
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]

@@ -49,7 +49,7 @@ export default function Lightbox({ project, projects = [], labels, onClose, onCh
       <section ref={dialog} className={styles.dialog} role="dialog" aria-modal="true" aria-label={[project.title, project.category].filter(Boolean).join(", ")} tabIndex={-1} {...swipe}>
         {labels?.closeLabel && <button className={`${styles.control} ${styles.close}`} type="button" onClick={onClose} aria-label={labels.closeLabel}><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" /></svg></button>}
         {labels?.prevLabel && <button className={`${styles.control} ${styles.previous}`} type="button" onClick={() => move(-1)} aria-label={labels.prevLabel} disabled={projects.length < 2}><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6" /></svg></button>}
-        <div className={styles.frame}><Image key={image.src} src={image.src} alt={image.alt} fill sizes="92vw" /></div>
+        <div className={styles.frame}><Image key={image.src} src={image.src} alt={image.alt} fill sizes="92vw" loading="eager" /></div>
         {labels?.nextLabel && <button className={`${styles.control} ${styles.next}`} type="button" onClick={() => move(1)} aria-label={labels.nextLabel} disabled={projects.length < 2}><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" /></svg></button>}
         <div className={styles.caption}><div><h2>{project.title}</h2><p>{project.caption}</p></div><span className={styles.counter}>{String(projectIndex + 1).padStart(2, "0")} / {String(projects.length).padStart(2, "0")}</span></div>
       </section>

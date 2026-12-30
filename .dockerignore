@@ -1,0 +1,15 @@
+# Only what the build needs is sent to Docker.
+*
+!app
+!components
+!data
+!docker
+!hooks
+!lib
+!public
+!styles
+!jsconfig.json
+!next.config.mjs
+!package.json
+!package-lock.json
+**/.env*

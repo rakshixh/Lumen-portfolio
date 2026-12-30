@@ -20,8 +20,12 @@ export default function HeroObject({ data }) {
   const { model, lighting, poster } = data;
 
   useEffect(() => {
-    if (reducedMotion || prefersStillImage()) return undefined;
     const element = root.current;
+    // The section is only tall enough to scroll through when there is something to animate.
+    const track = element.closest("[data-scroll-track]");
+    const keepStill = () => { track.dataset.still = ""; };
+    if (reducedMotion || prefersStillImage()) { keepStill(); return undefined; }
+    delete track.dataset.still;
     const cleanups = [];
     let cancelled = false;
 
@@ -42,7 +46,11 @@ export default function HeroObject({ data }) {
       // Browsers can take the graphics card back, for example after a phone sleeps.
       const onContextLost = () => setReady(false);
       const onContextRestored = () => setReady(true);
-      const onScroll = () => scene.setProgress(Math.min(window.scrollY / window.innerHeight, 1));
+      const onScroll = () => {
+        const { top, height } = track.getBoundingClientRect();
+        const distance = height - window.innerHeight;
+        scene.setProgress(distance > 0 ? Math.min(Math.max(-top / distance, 0), 1) : 0);
+      };
 
       visibility.observe(element);
       size.observe(element);
@@ -67,7 +75,10 @@ export default function HeroObject({ data }) {
     };
 
     // The still image stays in place if 3D cannot start.
-    const begin = () => start().catch((error) => console.warn("The 3D hero could not start.", error));
+    const begin = () => start().catch((error) => {
+      console.warn("The 3D hero could not start.", error);
+      keepStill();
+    });
     const idle = window.requestIdleCallback ? window.requestIdleCallback(begin, { timeout: 1500 }) : window.setTimeout(begin, 300);
     return () => {
       cancelled = true;
@@ -79,7 +90,7 @@ export default function HeroObject({ data }) {
 
   return (
     <div ref={root} className={`${styles.object} ${ready ? styles.ready : ""}`}>
-      <div className={styles.poster}><Image src={poster.src} alt={poster.alt} fill preload sizes="(max-aspect-ratio: 72/100) 139vw, 100vh" /></div>
+      <div className={styles.poster}><Image src={poster.src} alt={poster.alt} fill preload sizes="100vw" /></div>
       <canvas ref={canvas} className={styles.canvas} aria-hidden="true" />
     </div>
   );

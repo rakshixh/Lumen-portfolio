@@ -7,4 +7,7 @@
 html { background: var(--paper); }
 @include motion-allowed { html { scroll-behavior: smooth; } }
 
+// Set by the Cursor component while it is showing, so the normal arrow stays if it cannot run.
+html[data-custom-cursor], html[data-custom-cursor] * { cursor: none !important; }
+
 :focus-visible { outline: 2px solid var(--lumen); outline-offset: 4px; }

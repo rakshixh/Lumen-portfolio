@@ -4,7 +4,7 @@ export default function Contact({ data }) {
   return (
     <section id="contact" className={styles.section}>
       <h2 className={styles.title}>{data.title}</h2>
-      <a className={styles.email} href={`mailto:${data.email}`}>{data.email}</a>
+      {data.email && <a className={styles.email} href={`mailto:${data.email}`}>{data.email}</a>}
       {data.socials.length > 0 && <ul className={styles.socials}>{data.socials.map((social) => <li key={social.name}><a href={social.url} target="_blank" rel="noopener noreferrer">{social.name}</a></li>)}</ul>}
     </section>
   );

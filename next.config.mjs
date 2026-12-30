@@ -19,17 +19,23 @@ if (missing.length) {
 }
 
 const isDev = process.env.NODE_ENV === "development";
+// Set in the Dockerfile, where nginx serves the site as plain files and adds the headers itself.
+const isStatic = Boolean(process.env.STATIC_EXPORT);
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  ...(isStatic && { output: "export" }),
   poweredByHeader: false,
   agentRules: false,
   experimental: { agentUpgrade: false },
   images: {
+    unoptimized: isStatic,
     formats: ["image/avif", "image/webp"],
+    // While editing, a replaced picture shows up at once instead of hours later.
+    ...(isDev && { minimumCacheTTL: 0 }),
     remotePatterns: remoteImagePatterns(images, isDev),
   },
-  async headers() {
+  headers: isStatic ? undefined : async () => {
     return [
       {
         source: "/:path*",

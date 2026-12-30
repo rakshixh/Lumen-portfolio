@@ -6,7 +6,7 @@
 .button { display: inline-flex; min-height: 48px; align-items: center; margin-top: 28px; padding: 0 24px; border-radius: var(--pill); color: var(--paper); background: var(--ink); }
 .portrait { position: relative; overflow: hidden; aspect-ratio: 4 / 5; }
 .portrait img { object-fit: cover; }
-.stats { display: grid; gap: 28px var(--gutter); margin-top: clamp(24px, 6vw, 100px); }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(84px, 1fr)); gap: 28px clamp(12px, 2.4vw, 44px); margin-top: clamp(24px, 6vw, 100px); }
 @include breakpoint(768px) {
   .section { grid-template-columns: repeat(12, minmax(0, 1fr)); }
   .title { grid-column: 1 / -1; }
