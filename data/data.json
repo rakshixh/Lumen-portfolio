@@ -1,0 +1,258 @@
+{
+  "site": {
+    "name": "LUMEN",
+    "tagline": "Seen, not said.",
+    "title": "LUMEN | Alex Morgan",
+    "description": "Visual-first creative portfolio by Alex Morgan.",
+    "url": "https://lumen-portfolio.example",
+    "language": "en",
+    "socialImage": null
+  },
+  "theme": {
+    "ink": "#171612",
+    "paper": "#fbf9f3",
+    "surface": "#f1eee7",
+    "line": "#d9d2c4",
+    "muted": "#6b675f",
+    "accent": "#b58b4c",
+    "accentText": "#7d5a26",
+    "contactBackground": "#c1a575"
+  },
+  "owner": {
+    "name": "Alex Morgan",
+    "role": "Photographer & Art Director",
+    "location": "Brooklyn, New York"
+  },
+  "nav": {
+    "links": [
+      {
+        "label": "Work",
+        "href": "/#work"
+      },
+      {
+        "label": "Gallery",
+        "href": "/gallery"
+      },
+      {
+        "label": "About",
+        "href": "/#about"
+      },
+      {
+        "label": "Contact",
+        "href": "/#contact"
+      }
+    ],
+    "navigationLabel": "Main navigation",
+    "homeLabel": "LUMEN home",
+    "backToTopLabel": "Back to top",
+    "skipLinkLabel": "Skip to content",
+    "menuOpenLabel": "Open menu",
+    "menuCloseLabel": "Close menu"
+  },
+  "hero": {
+    "title": "LUMEN",
+    "subtitle": "Seen, not said.",
+    "image": {
+      "src": "https://picsum.photos/seed/lumen-hero/1920/1200",
+      "alt": "Cinematic light cutting through a dark architectural space"
+    },
+    "scrollCueLabel": "Explore the collection"
+  },
+  "projects": [
+    {
+      "id": "neon",
+      "title": "Neon",
+      "category": "Photography",
+      "caption": "Color after dark",
+      "featured": true,
+      "image": {
+        "src": "https://picsum.photos/seed/lumen-01/900/1200",
+        "alt": "Portrait in vivid neon light",
+        "width": 900,
+        "height": 1200
+      }
+    },
+    {
+      "id": "afterglow",
+      "title": "Afterglow",
+      "category": "Photography",
+      "caption": "The last light of day",
+      "featured": true,
+      "image": {
+        "src": "https://picsum.photos/seed/lumen-04/1000/1300",
+        "alt": "Warm evening light across a city rooftop",
+        "width": 1000,
+        "height": 1300
+      }
+    },
+    {
+      "id": "blue-hour",
+      "title": "Blue hour",
+      "category": "Photography",
+      "caption": "Between day and night",
+      "featured": false,
+      "image": {
+        "src": "https://picsum.photos/seed/lumen-06/900/1200",
+        "alt": "A lone figure on a blue city street at dusk",
+        "width": 900,
+        "height": 1200
+      }
+    },
+    {
+      "id": "open-air",
+      "title": "Open air",
+      "category": "Photography",
+      "caption": "A wider point of view",
+      "featured": false,
+      "image": {
+        "src": "https://picsum.photos/seed/lumen-09/1000/1300",
+        "alt": "Open landscape framed by dramatic clouds",
+        "width": 1000,
+        "height": 1300
+      }
+    },
+    {
+      "id": "silence",
+      "title": "Silence",
+      "category": "Campaign",
+      "caption": "A study in stillness",
+      "featured": true,
+      "image": {
+        "src": "https://picsum.photos/seed/lumen-02/1200/850",
+        "alt": "Minimal modern building beneath a pale sky",
+        "width": 1200,
+        "height": 850
+      }
+    },
+    {
+      "id": "form",
+      "title": "Form",
+      "category": "Campaign",
+      "caption": "Objects with presence",
+      "featured": false,
+      "image": {
+        "src": "https://picsum.photos/seed/lumen-05/1200/900",
+        "alt": "Sculptural product photographed against a clean backdrop",
+        "width": 1200,
+        "height": 900
+      }
+    },
+    {
+      "id": "still-life",
+      "title": "Still life",
+      "category": "Campaign",
+      "caption": "Everyday, reconsidered",
+      "featured": false,
+      "image": {
+        "src": "https://picsum.photos/seed/lumen-08/1000/1000",
+        "alt": "Thoughtfully composed still life with natural textures",
+        "width": 1000,
+        "height": 1000
+      }
+    },
+    {
+      "id": "drift",
+      "title": "Drift",
+      "category": "Moving image",
+      "caption": "Motion in quiet places",
+      "featured": false,
+      "image": {
+        "src": "https://picsum.photos/seed/lumen-03/1000/1000",
+        "alt": "Abstract motion and shadow on a sculptural surface",
+        "width": 1000,
+        "height": 1000
+      }
+    },
+    {
+      "id": "pulse",
+      "title": "Pulse",
+      "category": "Moving image",
+      "caption": "Light in motion",
+      "featured": false,
+      "image": {
+        "src": "https://picsum.photos/seed/lumen-07/1200/850",
+        "alt": "Close detail of a rhythmic light installation",
+        "width": 1200,
+        "height": 850
+      }
+    }
+  ],
+  "selectedWork": {
+    "eyebrow": "A few selected frames",
+    "title": "Selected work",
+    "linkLabel": "Explore the gallery"
+  },
+  "gallery": {
+    "eyebrow": "The visual archive",
+    "title": "A world in frames",
+    "description": "Selected images, campaigns, and moving studies. Filter by discipline, then open any frame to explore.",
+    "allLabel": "All work",
+    "filterLabel": "Filter gallery by category",
+    "listLabel": "Creative work gallery"
+  },
+  "about": {
+    "eyebrow": "A little context",
+    "title": "The eye behind it",
+    "portrait": {
+      "src": "https://picsum.photos/seed/lumen-portrait/1000/1200",
+      "alt": "Photographer Alex Morgan in the studio"
+    },
+    "bio": "Alex Morgan is a photographer and art director drawn to honest light and unexpected detail. Working across image-making, campaigns, and moving image, Alex builds visual worlds with feeling. Based in Brooklyn, available everywhere.",
+    "button": {
+      "label": "Start a conversation",
+      "href": "/#contact"
+    },
+    "stats": [
+      {
+        "value": 12,
+        "suffix": "+",
+        "label": "Years looking"
+      },
+      {
+        "value": 86,
+        "suffix": "",
+        "label": "Projects made"
+      },
+      {
+        "value": 24,
+        "suffix": "",
+        "label": "Places explored"
+      },
+      {
+        "value": 4,
+        "suffix": "",
+        "label": "Creative disciplines"
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "The next frame starts here",
+    "title": "Have a good one in mind?",
+    "email": "hello@lumen.studio",
+    "socials": [
+      {
+        "name": "Instagram",
+        "url": "https://instagram.com",
+        "icon": "instagram"
+      },
+      {
+        "name": "Behance",
+        "url": "https://behance.net",
+        "icon": "behance"
+      },
+      {
+        "name": "LinkedIn",
+        "url": "https://linkedin.com",
+        "icon": "linkedin"
+      }
+    ]
+  },
+  "footer": {
+    "text": "© 2026 Alex Morgan. All rights reserved."
+  },
+  "lightbox": {
+    "closeLabel": "Close image viewer",
+    "prevLabel": "Previous project",
+    "nextLabel": "Next project"
+  }
+}
