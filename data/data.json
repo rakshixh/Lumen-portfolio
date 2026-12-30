@@ -6,6 +6,7 @@
     "description": "Portfolio of Rakshith Acharya, photographer and art director.",
     "url": "https://lumen-creative-portfolio.vercel.app",
     "language": "en",
+    "icon": "/images/icon.png",
     "socialImage": null
   },
   "theme": {

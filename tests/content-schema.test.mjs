@@ -46,6 +46,7 @@ test("a scroll length outside the limits is reported", () => {
 
 test("the 3D object and optional images can be turned off", () => {
   const content = sample();
+  content.site.icon = null;
   content.hero.object = null;
   content.hero.image = null;
   content.about.portrait = null;

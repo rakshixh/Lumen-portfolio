@@ -28,7 +28,7 @@ Please fix data/data.json:
 
 | Section | What it controls |
 | --- | --- |
-| `site` | Site name, page title, description, web address and language. `socialImage` is the link-preview picture; `null` generates one for you. |
+| `site` | Site name, page title, description, web address and language. `icon` is the small browser-tab picture, a square PNG; `null` uses the first letter of your site name. `socialImage` is the link-preview picture; `null` generates one for you. |
 | `theme` | Colours, as six-digit hex values. `accentText` is used for small text, so keep it dark enough to read on `paper`. |
 | `owner` | Your name, role and location. |
 | `nav` | Menu links and labels. |

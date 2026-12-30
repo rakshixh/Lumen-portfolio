@@ -18,6 +18,7 @@ The camera was changed for this template: brand names were removed, the strap wa
 | File | Photographer | Source |
 | --- | --- | --- |
 | `public/images/glass.webp` | Altered Reality | [StockSnap FUL7CILDYQ](https://stocksnap.io/photo/camera-lens-FUL7CILDYQ) |
+| `public/images/icon.png` (cropped, straightened and brightened) | Altered Reality | [StockSnap FUL7CILDYQ](https://stocksnap.io/photo/camera-lens-FUL7CILDYQ) |
 | `public/images/vigil.webp` | Zukiman Mohamad | [StockSnap UEFE1HBGCT](https://stocksnap.io/photo/yellow-sunset-UEFE1HBGCT) |
 | `public/images/last-frame.webp` | Biel Morro | [StockSnap ZI9YW86PSR](https://stocksnap.io/photo/camera-dslr-ZI9YW86PSR) |
 | `public/images/afterglow.webp` | Mohamed Nohassi | [StockSnap O0FISPZH7K](https://stocksnap.io/photo/people-man-O0FISPZH7K) |
