@@ -52,8 +52,10 @@ Restart `npm run dev` after using an image from a new website. The published sit
 
 Use any `.glb` model:
 
-1. Put it in `public/models` and set `hero.object.model` to its path. It is centred and scaled for you. Keep it under about 1 MB, and avoid Draco or Meshopt compression.
-2. Set `hero.object.poster` to a square image of it with a transparent background. Visitors see this first, and it stays in place for people who prefer reduced motion or whose device cannot show 3D.
+1. Put it in `public/models` and set `hero.object.model` to its path. It is centred and scaled for you. Keep it to about 1 MB, and avoid Draco or Meshopt compression.
+2. Set `hero.object.poster` to an image of it with a transparent background. Visitors see this first, and it stays in place for people who prefer reduced motion or whose device cannot show 3D.
+
+If the model has an animation, its first one plays as visitors scroll, like the camera coming apart here. Any other model turns and moves closer instead. `hero.object.scrollScreens` sets how long that takes: `3.5` means three and a half screens of scrolling, and `1` suits a model without animation.
 
 `hero.object.lighting` is a small `.hdr` file that provides reflections. The included one suits most objects.
 

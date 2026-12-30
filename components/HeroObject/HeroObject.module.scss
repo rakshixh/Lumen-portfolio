@@ -1,7 +1,7 @@
 /* The still image is framed like the 3D camera, so the swap is seamless. */
 .object { position: absolute; inset: 0; overflow: hidden; }
-.poster { position: absolute; top: 50%; left: 50%; height: 100%; aspect-ratio: 1; transform: translate(-50%, -50%); transition: opacity .7s ease; }
-@media (max-aspect-ratio: 72/100) { .poster { width: 139%; height: auto; } }
+.poster { position: absolute; inset: 0; transition: opacity .7s ease; }
+.poster img { object-fit: contain; }
 .canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity .7s ease; }
 .ready .poster { opacity: 0; }
 .ready .canvas { opacity: 1; }

@@ -35,6 +35,10 @@ test("unsafe links and images are rejected", () => {
   assert.match(problem((content) => { content.projects[0].image.src = "/../secret.png"; }), /must be a file/);
 });
 
+test("a scroll length outside the limits is reported", () => {
+  assert.match(problem((content) => { content.hero.object.scrollScreens = 50; }), /scrollScreens/);
+});
+
 test("the 3D object and optional images can be turned off", () => {
   const content = sample();
   content.hero.object = null;

@@ -54,11 +54,12 @@
     "subtitle": "Photography and art direction",
     "scrollCueLabel": "Scroll",
     "object": {
-      "model": "/models/marble-bust.glb",
+      "model": "/models/camera.glb",
       "lighting": "/models/studio.hdr",
+      "scrollScreens": 3.5,
       "poster": {
-        "src": "/images/marble-bust.webp",
-        "alt": "Marble bust of a man under studio light"
+        "src": "/images/camera.webp",
+        "alt": "Worn black rangefinder camera under studio light"
       }
     },
     "image": null

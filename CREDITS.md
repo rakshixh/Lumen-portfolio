@@ -8,8 +8,10 @@ CC0 covers the photographers' and scanners' rights. If you use the photos of rec
 
 | File | Original | Author | Source |
 | --- | --- | --- | --- |
-| `public/models/marble-bust.glb`, `public/images/marble-bust.webp` | Marble Bust 01 | Rico Cilliers | [Poly Haven](https://polyhaven.com/a/marble_bust_01) |
+| `public/models/camera.glb`, `public/images/camera.webp` | Camera 01 | Rajil Jose Macatangay | [Poly Haven](https://polyhaven.com/a/Camera_01) |
 | `public/models/studio.hdr` | Studio Small 09 | Sergej Majboroda | [Poly Haven](https://polyhaven.com/a/studio_small_09) |
+
+The camera was changed for this template: brand names were removed, the strap was left out, the lens was separated into its parts and the scroll animation was added.
 
 ## Photos
 
