@@ -58,7 +58,7 @@
       "lighting": "/models/studio.hdr",
       "scrollScreens": 3.5,
       "poster": {
-        "src": "/images/camera.webp",
+        "src": "/images/camera-still.webp",
         "alt": "Worn black rangefinder camera under studio light"
       }
     },

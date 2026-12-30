@@ -46,6 +46,8 @@ Put files in `public/images` and refer to them as `/images/my-photo.jpg`. You ca
 
 WebP files keep the project small.
 
+When you replace a picture on a published site, give the new file a new name. Otherwise visitors may see the old one for a few hours.
+
 Restart `npm run dev` after using an image from a new website. The published site only loads the exact outside images listed in `data/data.json`.
 
 ### The 3D object

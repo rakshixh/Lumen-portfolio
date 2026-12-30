@@ -27,6 +27,8 @@ const nextConfig = {
   experimental: { agentUpgrade: false },
   images: {
     formats: ["image/avif", "image/webp"],
+    // While editing, a replaced picture shows up at once instead of hours later.
+    ...(isDev && { minimumCacheTTL: 0 }),
     remotePatterns: remoteImagePatterns(images, isDev),
   },
   async headers() {
