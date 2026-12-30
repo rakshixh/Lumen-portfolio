@@ -4,11 +4,24 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import styles from "./Nav.module.scss";
 
+const BAR_HEIGHT = 72;
+
 export default function Nav({ data, siteName, alwaysSolid = false }) {
   const [open, setOpen] = useState(false);
-  const [scrolled, setScrolled] = useState(false);
+  const [tone, setTone] = useState("clear");
+  const [hidden, setHidden] = useState(false);
   useEffect(() => {
-    const update = () => setScrolled(window.scrollY > 24);
+    let previous = window.scrollY;
+    const update = () => {
+      const current = window.scrollY;
+      // The opening is dark, so the bar stays dark until the work section reaches it.
+      const pastOpening = (document.getElementById("work")?.getBoundingClientRect().top ?? 0) <= BAR_HEIGHT;
+      setTone(current < 24 ? "clear" : pastOpening ? "solid" : "dark");
+      if (Math.abs(current - previous) > 6) {
+        setHidden(current > previous && current > BAR_HEIGHT);
+        previous = current;
+      }
+    };
     window.addEventListener("scroll", update, { passive: true });
     update();
     return () => window.removeEventListener("scroll", update);
@@ -25,7 +38,7 @@ export default function Nav({ data, siteName, alwaysSolid = false }) {
     };
   }, [open]);
   return (
-    <header className={`${styles.header} ${scrolled || open || alwaysSolid ? styles.solid : ""} ${open ? styles.menuOpen : ""}`}>
+    <header className={`${styles.header} ${open || alwaysSolid || tone === "solid" ? styles.solid : ""} ${tone === "dark" ? styles.dark : ""} ${hidden && !open ? styles.hidden : ""} ${open ? styles.menuOpen : ""}`}>
       <a className={styles.skip} href="#main">{data.skipLinkLabel}</a>
       <nav className={styles.nav} aria-label={data.navigationLabel}>
         <Link href="/" className={`${styles.logo} display`} aria-label={data.homeLabel}>{siteName}</Link>

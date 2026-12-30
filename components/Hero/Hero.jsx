@@ -1,16 +1,20 @@
 import Image from "next/image";
-import Reveal from "@/components/Reveal/Reveal";
+import HeroObject from "@/components/HeroObject/HeroObject";
 import styles from "./Hero.module.scss";
 
-export default function Hero({ data }) {
+export default function Hero({ data, owner }) {
   return (
     <section className={styles.hero} aria-label={data.title}>
-      {data.image && <Image className={styles.image} src={data.image.src} alt={data.image.alt} fill preload sizes="100vw" />}
-      {data.image && <div className={styles.shade} />}
-      <div className={styles.content}>
-        <Reveal><p className={styles.kicker}>{data.subtitle}</p><h1 className={styles.title}>{data.title}</h1></Reveal>
+      <div className={styles.stage}>
+        {data.image && <Image className={styles.image} src={data.image.src} alt={data.image.alt} fill preload={!data.object} sizes="100vw" />}
+        <h1 className={styles.title} style={{ "--characters": Math.max([...data.title].length, 4) }}>{data.title}</h1>
+        {data.object && <HeroObject data={data.object} />}
+        <div className={styles.details}>
+          <p>{data.subtitle}</p>
+          <p>{owner.name}<br />{owner.location}</p>
+          <a href="#work">{data.scrollCueLabel}<span aria-hidden="true">↓</span></a>
+        </div>
       </div>
-      <a className={styles.cue} href="#work"><span aria-hidden="true" />{data.scrollCueLabel}</a>
     </section>
   );
 }

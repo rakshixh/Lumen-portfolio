@@ -3,25 +3,25 @@
     "name": "LUMEN",
     "tagline": "Seen, not said.",
     "title": "LUMEN | Alex Morgan",
-    "description": "Visual-first creative portfolio by Alex Morgan.",
+    "description": "Portfolio of Alex Morgan, photographer and art director.",
     "url": "https://lumen-portfolio.example",
     "language": "en",
     "socialImage": null
   },
   "theme": {
-    "ink": "#171612",
-    "paper": "#fbf9f3",
-    "surface": "#f1eee7",
-    "line": "#d9d2c4",
-    "muted": "#6b675f",
-    "accent": "#b58b4c",
-    "accentText": "#7d5a26",
-    "contactBackground": "#c1a575"
+    "ink": "#0c0c0d",
+    "paper": "#f3f3f1",
+    "surface": "#e4e4e1",
+    "line": "#cfcfcb",
+    "muted": "#5f5f5d",
+    "accent": "#ff4a2b",
+    "accentText": "#b42a12",
+    "contactBackground": "#0c0c0d"
   },
   "owner": {
     "name": "Alex Morgan",
     "role": "Photographer & Art Director",
-    "location": "Brooklyn, New York"
+    "location": "London"
   },
   "nav": {
     "links": [
@@ -51,153 +51,129 @@
   },
   "hero": {
     "title": "LUMEN",
-    "subtitle": "Seen, not said.",
-    "image": {
-      "src": "https://picsum.photos/seed/lumen-hero/1920/1200",
-      "alt": "Cinematic light cutting through a dark architectural space"
+    "subtitle": "Photography and art direction",
+    "scrollCueLabel": "Scroll",
+    "object": {
+      "model": "/models/marble-bust.glb",
+      "lighting": "/models/studio.hdr",
+      "poster": {
+        "src": "/images/marble-bust.webp",
+        "alt": "Marble bust of a man under studio light"
+      }
     },
-    "scrollCueLabel": "Explore the collection"
+    "image": null
+  },
+  "intro": {
+    "text": "I photograph stone, structure and the light that falls between them, for people who would rather show than tell."
   },
   "projects": [
     {
-      "id": "neon",
-      "title": "Neon",
-      "category": "Photography",
-      "caption": "Color after dark",
+      "id": "repose",
+      "title": "Repose",
+      "category": "Sculpture",
+      "caption": "Marble at rest, afternoon sun",
       "featured": true,
       "image": {
-        "src": "https://picsum.photos/seed/lumen-01/900/1200",
-        "alt": "Portrait in vivid neon light",
-        "width": 900,
-        "height": 1200
+        "src": "/images/repose.webp",
+        "alt": "Close view of a reclining marble figure with one arm folded over the head",
+        "width": 2000,
+        "height": 1515
       }
     },
     {
-      "id": "afterglow",
-      "title": "Afterglow",
-      "category": "Photography",
-      "caption": "The last light of day",
+      "id": "shell",
+      "title": "Shell",
+      "category": "Architecture",
+      "caption": "Ribbed roofs against a black sky",
       "featured": true,
       "image": {
-        "src": "https://picsum.photos/seed/lumen-04/1000/1300",
-        "alt": "Warm evening light across a city rooftop",
-        "width": 1000,
-        "height": 1300
+        "src": "/images/shell.webp",
+        "alt": "Black and white view of overlapping ribbed metal roofs",
+        "width": 2000,
+        "height": 1500
       }
     },
     {
-      "id": "blue-hour",
-      "title": "Blue hour",
-      "category": "Photography",
-      "caption": "Between day and night",
-      "featured": false,
-      "image": {
-        "src": "https://picsum.photos/seed/lumen-06/900/1200",
-        "alt": "A lone figure on a blue city street at dusk",
-        "width": 900,
-        "height": 1200
-      }
-    },
-    {
-      "id": "open-air",
-      "title": "Open air",
-      "category": "Photography",
-      "caption": "A wider point of view",
-      "featured": false,
-      "image": {
-        "src": "https://picsum.photos/seed/lumen-09/1000/1300",
-        "alt": "Open landscape framed by dramatic clouds",
-        "width": 1000,
-        "height": 1300
-      }
-    },
-    {
-      "id": "silence",
-      "title": "Silence",
-      "category": "Campaign",
-      "caption": "A study in stillness",
+      "id": "helix",
+      "title": "Helix",
+      "category": "Interiors",
+      "caption": "Looking down five floors",
       "featured": true,
       "image": {
-        "src": "https://picsum.photos/seed/lumen-02/1200/850",
-        "alt": "Minimal modern building beneath a pale sky",
-        "width": 1200,
-        "height": 850
+        "src": "/images/helix.webp",
+        "alt": "Spiral staircase seen from above, curling into the dark",
+        "width": 2000,
+        "height": 1500
       }
     },
     {
-      "id": "form",
-      "title": "Form",
-      "category": "Campaign",
-      "caption": "Objects with presence",
-      "featured": false,
+      "id": "embrace",
+      "title": "Embrace",
+      "category": "Sculpture",
+      "caption": "Two figures, one gesture",
+      "featured": true,
       "image": {
-        "src": "https://picsum.photos/seed/lumen-05/1200/900",
-        "alt": "Sculptural product photographed against a clean backdrop",
-        "width": 1200,
-        "height": 900
+        "src": "/images/embrace.webp",
+        "alt": "Marble sculpture of a winged figure embracing a woman",
+        "width": 2000,
+        "height": 1335
       }
     },
     {
-      "id": "still-life",
-      "title": "Still life",
-      "category": "Campaign",
-      "caption": "Everyday, reconsidered",
+      "id": "arcade",
+      "title": "Arcade",
+      "category": "Architecture",
+      "caption": "Concrete arches in series",
       "featured": false,
       "image": {
-        "src": "https://picsum.photos/seed/lumen-08/1000/1000",
-        "alt": "Thoughtfully composed still life with natural textures",
-        "width": 1000,
-        "height": 1000
+        "src": "/images/arcade.webp",
+        "alt": "Black and white view up at repeating concrete arches",
+        "width": 1500,
+        "height": 2000
       }
     },
     {
-      "id": "drift",
-      "title": "Drift",
-      "category": "Moving image",
-      "caption": "Motion in quiet places",
+      "id": "seraph",
+      "title": "Seraph",
+      "category": "Sculpture",
+      "caption": "Stone that seems to breathe",
       "featured": false,
       "image": {
-        "src": "https://picsum.photos/seed/lumen-03/1000/1000",
-        "alt": "Abstract motion and shadow on a sculptural surface",
-        "width": 1000,
-        "height": 1000
+        "src": "/images/seraph.webp",
+        "alt": "Black and white profile of a carved angel with curled hair",
+        "width": 1500,
+        "height": 2000
       }
     },
     {
-      "id": "pulse",
-      "title": "Pulse",
-      "category": "Moving image",
-      "caption": "Light in motion",
+      "id": "threshold",
+      "title": "Threshold",
+      "category": "Interiors",
+      "caption": "Toward the light",
       "featured": false,
       "image": {
-        "src": "https://picsum.photos/seed/lumen-07/1200/850",
-        "alt": "Close detail of a rhythmic light installation",
-        "width": 1200,
-        "height": 850
+        "src": "/images/threshold.webp",
+        "alt": "Dark symmetrical staircase rising to a bright window",
+        "width": 1501,
+        "height": 2000
       }
     }
   ],
   "selectedWork": {
-    "eyebrow": "A few selected frames",
     "title": "Selected work",
-    "linkLabel": "Explore the gallery"
+    "linkLabel": "All work"
   },
   "gallery": {
-    "eyebrow": "The visual archive",
-    "title": "A world in frames",
-    "description": "Selected images, campaigns, and moving studies. Filter by discipline, then open any frame to explore.",
-    "allLabel": "All work",
+    "title": "Gallery",
+    "description": "Sculpture, architecture and interiors. Choose a frame to look closer.",
+    "allLabel": "All",
     "filterLabel": "Filter gallery by category",
     "listLabel": "Creative work gallery"
   },
   "about": {
-    "eyebrow": "A little context",
-    "title": "The eye behind it",
-    "portrait": {
-      "src": "https://picsum.photos/seed/lumen-portrait/1000/1200",
-      "alt": "Photographer Alex Morgan in the studio"
-    },
-    "bio": "Alex Morgan is a photographer and art director drawn to honest light and unexpected detail. Working across image-making, campaigns, and moving image, Alex builds visual worlds with feeling. Based in Brooklyn, available everywhere.",
+    "title": "About",
+    "portrait": null,
+    "bio": "Alex Morgan is a photographer and art director drawn to honest light and unexpected detail. The work moves between still image, campaign and exhibition, always starting with one question: what is worth looking at twice?",
     "button": {
       "label": "Start a conversation",
       "href": "/#contact"
@@ -205,8 +181,8 @@
     "stats": [
       {
         "value": 12,
-        "suffix": "+",
-        "label": "Years looking"
+        "suffix": "",
+        "label": "Years behind a camera"
       },
       {
         "value": 86,
@@ -216,34 +192,25 @@
       {
         "value": 24,
         "suffix": "",
-        "label": "Places explored"
-      },
-      {
-        "value": 4,
-        "suffix": "",
-        "label": "Creative disciplines"
+        "label": "Cities photographed"
       }
     ]
   },
   "contact": {
-    "eyebrow": "The next frame starts here",
-    "title": "Have a good one in mind?",
+    "title": "Have something worth looking at?",
     "email": "hello@lumen.studio",
     "socials": [
       {
         "name": "Instagram",
-        "url": "https://instagram.com",
-        "icon": "instagram"
+        "url": "https://instagram.com"
       },
       {
         "name": "Behance",
-        "url": "https://behance.net",
-        "icon": "behance"
+        "url": "https://behance.net"
       },
       {
         "name": "LinkedIn",
-        "url": "https://linkedin.com",
-        "icon": "linkedin"
+        "url": "https://linkedin.com"
       }
     ]
   },

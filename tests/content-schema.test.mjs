@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
-import { listImages, parseContent } from "../lib/content-schema.mjs";
+import { listImages, listModels, parseContent } from "../lib/content-schema.mjs";
 
 const sample = () => JSON.parse(readFileSync(new URL("../data/data.json", import.meta.url), "utf8"));
 const problem = (change) => {
@@ -35,9 +35,12 @@ test("unsafe links and images are rejected", () => {
   assert.match(problem((content) => { content.projects[0].image.src = "/../secret.png"; }), /must be a file/);
 });
 
-test("optional images can be turned off", () => {
+test("the 3D object and optional images can be turned off", () => {
   const content = sample();
+  content.hero.object = null;
   content.hero.image = null;
   content.about.portrait = null;
-  assert.equal(listImages(parseContent(content)).length, content.projects.length);
+  const parsed = parseContent(content);
+  assert.equal(listImages(parsed).length, content.projects.length);
+  assert.deepEqual(listModels(parsed), []);
 });
