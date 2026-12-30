@@ -3,7 +3,7 @@
     "name": "LUMEN",
     "tagline": "Seen, not said.",
     "title": "LUMEN | Rakshith Acharya",
-    "description": "Portfolio of Rakshith Acharya, full-stack developer with an eye for photography. A free, open-source template.",
+    "description": "Portfolio of Rakshith Acharya, photographer and art director.",
     "url": "https://lumen-creative-portfolio.vercel.app",
     "language": "en",
     "socialImage": null
@@ -20,8 +20,8 @@
   },
   "owner": {
     "name": "Rakshith Acharya",
-    "role": "Full-stack developer",
-    "location": "Udupi, Karnataka"
+    "role": "Photographer & Art Director",
+    "location": "London"
   },
   "nav": {
     "links": [
@@ -51,7 +51,7 @@
   },
   "hero": {
     "title": "LUMEN",
-    "subtitle": "Code, light and photography",
+    "subtitle": "Photography and art direction",
     "scrollCueLabel": "Scroll",
     "object": {
       "model": "/models/camera.glb",
@@ -65,7 +65,7 @@
     "image": null
   },
   "intro": {
-    "text": "I build for the web. When I'm not coding, I switch to photography and visual art."
+    "text": "I photograph the minutes most people miss: first light, last light, and whoever is still out there with a camera."
   },
   "projects": [
     {
@@ -174,12 +174,12 @@
     }
   ],
   "selectedWork": {
-    "title": "Sample work",
+    "title": "Selected work",
     "linkLabel": "All work"
   },
   "gallery": {
     "title": "Gallery",
-    "description": "Sample photos, free for anyone to reuse. Choose a frame to look closer.",
+    "description": "Studio, field, portrait and landscape. Choose a frame to look closer.",
     "allLabel": "All",
     "filterLabel": "Filter gallery by category",
     "listLabel": "Creative work gallery"
@@ -187,32 +187,37 @@
   "about": {
     "title": "About",
     "portrait": null,
-    "bio": "Rakshith Acharya is a full-stack software engineer working across the JavaScript ecosystem, who enjoys fast websites, new frameworks and open source. Away from the code editor, it's photography and visual art, because pixels deserve love too.",
+    "bio": "Rakshith Acharya is a photographer and art director drawn to honest light and unexpected detail. The work moves between still image, campaign and exhibition, always starting with one question: what is worth looking at twice?",
     "button": {
-      "label": "See my GitHub",
-      "href": "https://github.com/rakshixh"
+      "label": "Start a conversation",
+      "href": "/#contact"
     },
     "stats": [
       {
-        "value": 16,
+        "value": 12,
         "suffix": "",
-        "label": "Public projects on GitHub"
+        "label": "Years"
       },
       {
-        "value": 2021,
+        "value": 86,
         "suffix": "",
-        "label": "On GitHub since"
+        "label": "Projects"
+      },
+      {
+        "value": 24,
+        "suffix": "",
+        "label": "Cities"
       }
     ]
   },
   "contact": {
-    "title": "Let's build something worth looking at.",
+    "title": "Have something worth looking at?",
     "email": null,
-    "link": {
-      "label": "github.com/rakshixh",
-      "url": "https://github.com/rakshixh"
-    },
     "socials": [
+      {
+        "name": "GitHub",
+        "url": "https://github.com/rakshixh"
+      },
       {
         "name": "LinkedIn",
         "url": "https://www.linkedin.com/in/rakshixh/"
@@ -224,7 +229,7 @@
     ]
   },
   "footer": {
-    "text": "© 2026 Rakshith Acharya. Free and open source."
+    "text": "© 2026 Rakshith Acharya. All rights reserved."
   },
   "lightbox": {
     "closeLabel": "Close image viewer",

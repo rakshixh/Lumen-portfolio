@@ -37,7 +37,7 @@ Please fix data/data.json:
 | `projects` | All your work. Projects with `featured: true` also appear on the home page. |
 | `selectedWork`, `gallery` | Headings and labels around your projects. Gallery filters are made from the project categories. |
 | `about` | Bio, portrait, button and stats. `portrait` and `button` can be `null`; `stats` can be `[]`. |
-| `contact` | Large `email` and `link`, either of which can be `null`, and smaller social links. Any site works. |
+| `contact` | Email, which can be `null`, and social links. Any site works. |
 | `footer`, `lightbox` | Footer text and image-viewer labels. |
 
 ### Images

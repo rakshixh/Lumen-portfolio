@@ -1,10 +1,9 @@
 @use "@/styles/mixins" as *;
 .section { display: flex; flex-direction: column; padding: clamp(80px, 13vw, 200px) var(--gutter) 40px; color: var(--paper); background: var(--contact-background); }
 .title { max-width: 9em; margin: 0; font-size: clamp(3rem, 10.6vw, 12rem); text-wrap: balance; }
-.main { align-self: flex-start; margin-top: clamp(40px, 6vw, 90px); overflow-wrap: anywhere; font-size: clamp(1.35rem, 3.4vw, 3.4rem); font-weight: 500; letter-spacing: -.04em; text-decoration: underline; text-decoration-thickness: .06em; text-underline-offset: .16em; }
-.main + .main { margin-top: 20px; }
+.email { align-self: flex-start; margin-top: clamp(40px, 6vw, 90px); overflow-wrap: anywhere; font-size: clamp(1.35rem, 3.4vw, 3.4rem); font-weight: 500; letter-spacing: -.04em; text-decoration: underline; text-decoration-thickness: .06em; text-underline-offset: .16em; }
 .socials { display: flex; flex-wrap: wrap; gap: 6px 28px; margin: auto 0 0; padding: 48px 0 0; list-style: none; }
 .socials a { display: inline-flex; min-height: 44px; align-items: center; }
 // Upright screens would leave a large gap above the social links.
 @media (min-width: 768px) and (orientation: landscape) { .section { min-height: 100svh; } }
-@include hover-capable { .main, .socials a { transition: color .2s; } .main:hover, .socials a:hover { color: var(--lumen); } }
+@include hover-capable { .email, .socials a { transition: color .2s; } .email:hover, .socials a:hover { color: var(--lumen); } }
