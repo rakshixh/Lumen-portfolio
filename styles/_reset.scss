@@ -1,6 +1,6 @@
 *, *::before, *::after { box-sizing: border-box; }
-body { margin: 0; min-width: 320px; background: var(--ink); color: var(--paper); }
+body { margin: 0; min-width: 320px; color: var(--ink); background: var(--paper); }
 button, a { color: inherit; }
 button { font: inherit; }
 img { display: block; max-width: 100%; }
-::selection { color: var(--ink); background: var(--lumen); }
+::selection { color: var(--paper); background: var(--lumen); }
