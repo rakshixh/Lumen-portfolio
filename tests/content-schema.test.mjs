@@ -35,6 +35,11 @@ test("unsafe links and images are rejected", () => {
   assert.match(problem((content) => { content.projects[0].image.src = "/../secret.png"; }), /must be a file/);
 });
 
+test("email is optional, but must be a real address when given", () => {
+  assert.equal(problem((content) => { content.contact.email = null; }), "");
+  assert.match(problem((content) => { content.contact.email = "nobody"; }), /email address/);
+});
+
 test("a scroll length outside the limits is reported", () => {
   assert.match(problem((content) => { content.hero.object.scrollScreens = 50; }), /scrollScreens/);
 });

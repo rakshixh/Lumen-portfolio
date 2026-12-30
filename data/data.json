@@ -2,8 +2,8 @@
   "site": {
     "name": "LUMEN",
     "tagline": "Seen, not said.",
-    "title": "LUMEN | Alex Morgan",
-    "description": "Portfolio of Alex Morgan, photographer and art director.",
+    "title": "LUMEN | Rakshith Acharya",
+    "description": "Portfolio of Rakshith Acharya, full-stack developer with an eye for photography. A free, open-source template.",
     "url": "https://lumen-creative-portfolio.vercel.app",
     "language": "en",
     "socialImage": null
@@ -19,9 +19,9 @@
     "contactBackground": "#0c0c0d"
   },
   "owner": {
-    "name": "Alex Morgan",
-    "role": "Photographer & Art Director",
-    "location": "London"
+    "name": "Rakshith Acharya",
+    "role": "Full-stack developer",
+    "location": "Udupi, Karnataka"
   },
   "nav": {
     "links": [
@@ -51,7 +51,7 @@
   },
   "hero": {
     "title": "LUMEN",
-    "subtitle": "Photography and art direction",
+    "subtitle": "Code, light and photography",
     "scrollCueLabel": "Scroll",
     "object": {
       "model": "/models/camera.glb",
@@ -65,7 +65,7 @@
     "image": null
   },
   "intro": {
-    "text": "I photograph the minutes most people miss: first light, last light, and whoever is still out there with a camera."
+    "text": "I build for the web. When I'm not coding, I switch to photography and visual art."
   },
   "projects": [
     {
@@ -174,12 +174,12 @@
     }
   ],
   "selectedWork": {
-    "title": "Selected work",
+    "title": "Sample work",
     "linkLabel": "All work"
   },
   "gallery": {
     "title": "Gallery",
-    "description": "Studio, field, portrait and landscape. Choose a frame to look closer.",
+    "description": "Sample photos, free for anyone to reuse. Choose a frame to look closer.",
     "allLabel": "All",
     "filterLabel": "Filter gallery by category",
     "listLabel": "Creative work gallery"
@@ -187,49 +187,44 @@
   "about": {
     "title": "About",
     "portrait": null,
-    "bio": "Alex Morgan is a photographer and art director drawn to honest light and unexpected detail. The work moves between still image, campaign and exhibition, always starting with one question: what is worth looking at twice?",
+    "bio": "Rakshith Acharya is a full-stack software engineer working across the JavaScript ecosystem, who enjoys fast websites, new frameworks and open source. Away from the code editor, it's photography and visual art, because pixels deserve love too.",
     "button": {
-      "label": "Start a conversation",
-      "href": "/#contact"
+      "label": "See my GitHub",
+      "href": "https://github.com/rakshixh"
     },
     "stats": [
       {
-        "value": 12,
+        "value": 16,
         "suffix": "",
-        "label": "Years behind a camera"
+        "label": "Public projects on GitHub"
       },
       {
-        "value": 86,
+        "value": 2021,
         "suffix": "",
-        "label": "Projects made"
-      },
-      {
-        "value": 24,
-        "suffix": "",
-        "label": "Cities photographed"
+        "label": "On GitHub since"
       }
     ]
   },
   "contact": {
-    "title": "Have something worth looking at?",
-    "email": "hello@lumen.studio",
+    "title": "Let's build something worth looking at.",
+    "email": null,
+    "link": {
+      "label": "github.com/rakshixh",
+      "url": "https://github.com/rakshixh"
+    },
     "socials": [
       {
-        "name": "Instagram",
-        "url": "https://instagram.com"
-      },
-      {
-        "name": "Behance",
-        "url": "https://behance.net"
-      },
-      {
         "name": "LinkedIn",
-        "url": "https://linkedin.com"
+        "url": "https://www.linkedin.com/in/rakshixh/"
+      },
+      {
+        "name": "Get this template",
+        "url": "https://github.com/rakshixh/Lumen-portfolio"
       }
     ]
   },
   "footer": {
-    "text": "© 2026 Alex Morgan. All rights reserved."
+    "text": "© 2026 Rakshith Acharya. Free and open source."
   },
   "lightbox": {
     "closeLabel": "Close image viewer",
