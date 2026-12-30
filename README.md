@@ -1,10 +1,14 @@
 # LUMEN
 
+[![Checks](https://github.com/rakshixh/Lumen-portfolio/actions/workflows/checks.yml/badge.svg)](https://github.com/rakshixh/Lumen-portfolio/actions/workflows/checks.yml)
+
 A free, open-source portfolio template with an interactive 3D opening and full-width photography. Built with Next.js, Three.js, plain JavaScript and SCSS Modules. All content lives in one file.
+
+**[See it live](https://lumen-creative-portfolio.vercel.app)**
 
 ## Start
 
-You need Node.js 20.11 or newer.
+Click **Use this template** on GitHub to make your own copy, then download it. You need Node.js 22 or newer.
 
 ```bash
 npm install
@@ -42,7 +46,7 @@ Put files in `public/images` and refer to them as `/images/my-photo.jpg`. You ca
 
 WebP files keep the project small.
 
-Restart `npm run dev` after using an image from a new website.
+Restart `npm run dev` after using an image from a new website. The published site only loads the exact outside images listed in `data/data.json`.
 
 ### The 3D object
 
@@ -61,7 +65,24 @@ npm run check
 
 This runs the linter, tests and production build. Then set `site.url` to your real address and deploy to any host that runs Next.js, such as Vercel. No extra settings are needed.
 
-Security headers are set in `next.config.mjs`. If you add an outside script, video or font, allow its address in the Content Security Policy there.
+Security headers are set in [`lib/security.mjs`](./lib/security.mjs). If you add an outside script, video or font, allow its address in the Content Security Policy there.
+
+The `.github` folder, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md` and `SECURITY.md` are for this project. You can delete them from your own portfolio.
+
+## Where things are
+
+| Folder | What is in it |
+| --- | --- |
+| `data` | All content, in one file |
+| `public` | Images, 3D files and the font |
+| `app` | Pages, link-preview image, icon and sitemap |
+| `components` | Page sections, each with its own styles |
+| `lib` | Content checks, security rules and the 3D scene |
+| `tests` | Automatic tests |
+
+## Contribute
+
+Bug reports, ideas and pull requests are welcome. Start with [CONTRIBUTING.md](./CONTRIBUTING.md). Report security problems privately, as described in [SECURITY.md](./SECURITY.md).
 
 ## Licence
 

@@ -1,6 +1,23 @@
 {
   "name": "lumen-portfolio",
   "version": "1.0.0",
+  "description": "A free, open-source portfolio template with an interactive 3D opening. All content lives in one file.",
+  "keywords": [
+    "portfolio",
+    "template",
+    "nextjs",
+    "react",
+    "threejs",
+    "photography"
+  ],
+  "homepage": "https://lumen-creative-portfolio.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rakshixh/Lumen-portfolio.git"
+  },
+  "bugs": "https://github.com/rakshixh/Lumen-portfolio/issues",
+  "author": "Rakshith Acharya",
+  "license": "MIT",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -26,7 +43,6 @@
     "postcss": "8.5.35"
   },
   "engines": {
-    "node": ">=20.11"
-  },
-  "license": "MIT"
+    "node": ">=22"
+  }
 }
