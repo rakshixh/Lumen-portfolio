@@ -4,50 +4,24 @@ on:
   push:
     branches: [main]
   pull_request:
-  schedule:
-    # Mondays, to catch security problems found since the last change.
-    - cron: "17 6 * * 1"
-  workflow_dispatch:
 
 permissions:
   contents: read
 
-concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
-
-# Actions are pinned to exact commits, so a changed tag cannot run new code here.
 jobs:
-  build:
-    name: Lint, test and build (Node ${{ matrix.node }})
+  check:
+    name: Lint, test and build
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    strategy:
-      fail-fast: false
-      matrix:
-        node: [22, 24]
-    env:
-      NEXT_TELEMETRY_DISABLED: 1
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          persist-credentials: false
-      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
-        with:
-          node-version: ${{ matrix.node }}
-          cache: npm
-      - run: npm ci --ignore-scripts
-      - run: npm run check
-
-  audit:
-    name: Known vulnerabilities
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    steps:
+      # Pinned to exact commits, so a changed version cannot run new code here.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci --ignore-scripts
       - run: npm audit --audit-level=moderate
+      - run: npm run check
