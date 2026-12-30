@@ -22,11 +22,10 @@ Open `http://localhost:3000`.
 No Node.js needed, only [Docker](https://docs.docker.com/get-started/get-docker/):
 
 ```bash
-docker build -t lumen .
-docker run --rm -p 3000:3000 lumen
+docker compose up --build
 ```
 
-Open `http://localhost:3000`, and press `Ctrl + C` to stop. This runs the finished site, so build it again after changing anything.
+Open `http://localhost:3000`, and press `Ctrl + C` to stop. This runs the finished site, so run the command again after changing anything. If port 3000 is taken, set another one with `PORT=8080` in a file called `.env`.
 
 The image is about 10 MB: nginx and the finished files, nothing else. Photos are not resized for each device here, so keep them small.
 
