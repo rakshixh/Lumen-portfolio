@@ -1,3 +1,4 @@
-.stat { display: flex; flex-direction: column; gap: 10px; padding-top: 14px; border-top: 1px solid var(--ink); }
-.value { font-size: clamp(3.4rem, 9vw, 9rem); font-variant-numeric: tabular-nums; }
+.stat { display: flex; flex-direction: column; gap: 10px; padding-top: 14px; border-top: 1px solid var(--ink); text-align: center; }
+// The padding balances the tight letter spacing, which would otherwise pull the number off centre.
+.value { padding-right: .06em; font-size: clamp(3.4rem, 9vw, 9rem); font-variant-numeric: tabular-nums; }
 .label { color: var(--mute); }
