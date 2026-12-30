@@ -65,98 +65,111 @@
     "image": null
   },
   "intro": {
-    "text": "I photograph stone, structure and the light that falls between them, for people who would rather show than tell."
+    "text": "I photograph the minutes most people miss: first light, last light, and whoever is still out there with a camera."
   },
   "projects": [
     {
-      "id": "repose",
-      "title": "Repose",
-      "category": "Sculpture",
-      "caption": "Marble at rest, afternoon sun",
+      "id": "glass",
+      "title": "Glass",
+      "category": "Studio",
+      "caption": "Light, bent eight times",
       "featured": true,
       "image": {
-        "src": "/images/repose.webp",
-        "alt": "Close view of a reclining marble figure with one arm folded over the head",
+        "src": "/images/glass.webp",
+        "alt": "Camera lens glowing orange and violet in blue light",
         "width": 2000,
-        "height": 1515
+        "height": 1333
       }
     },
     {
-      "id": "shell",
-      "title": "Shell",
-      "category": "Architecture",
-      "caption": "Ribbed roofs against a black sky",
+      "id": "vigil",
+      "title": "Vigil",
+      "category": "Field",
+      "caption": "Waiting for the last colour",
       "featured": true,
       "image": {
-        "src": "/images/shell.webp",
-        "alt": "Black and white view of overlapping ribbed metal roofs",
+        "src": "/images/vigil.webp",
+        "alt": "Silhouette of a photographer beside a tripod on rocks under a yellow sky",
+        "width": 2000,
+        "height": 1333
+      }
+    },
+    {
+      "id": "last-frame",
+      "title": "Last frame",
+      "category": "Field",
+      "caption": "The sun, saved twice",
+      "featured": true,
+      "image": {
+        "src": "/images/last-frame.webp",
+        "alt": "Hands holding a camera that shows a red sunset on its screen",
+        "width": 2000,
+        "height": 1330
+      }
+    },
+    {
+      "id": "afterglow",
+      "title": "Afterglow",
+      "category": "Portrait",
+      "caption": "Checking the shot",
+      "featured": true,
+      "image": {
+        "src": "/images/afterglow.webp",
+        "alt": "Silhouette of a photographer looking down at a camera against a red sky",
+        "width": 2000,
+        "height": 1460
+      }
+    },
+    {
+      "id": "valley-road",
+      "title": "Valley road",
+      "category": "Landscape",
+      "caption": "One red coat, no traffic",
+      "featured": false,
+      "image": {
+        "src": "/images/valley-road.webp",
+        "alt": "Person in a red coat on an empty road between dark mountains",
+        "width": 1335,
+        "height": 2000
+      }
+    },
+    {
+      "id": "negatives",
+      "title": "Negatives",
+      "category": "Studio",
+      "caption": "Before there was a delete button",
+      "featured": false,
+      "image": {
+        "src": "/images/negatives.webp",
+        "alt": "Strips of developed colour film on a white table",
+        "width": 1596,
+        "height": 2000
+      }
+    },
+    {
+      "id": "above-the-clouds",
+      "title": "Above the clouds",
+      "category": "Landscape",
+      "caption": "Set up before sunrise",
+      "featured": false,
+      "image": {
+        "src": "/images/above-the-clouds.webp",
+        "alt": "Camera on a tripod by a railing above a bank of golden clouds",
+        "width": 2000,
+        "height": 1333
+      }
+    },
+    {
+      "id": "shoreline",
+      "title": "Shoreline",
+      "category": "Field",
+      "caption": "Low tide, long wait",
+      "featured": false,
+      "image": {
+        "src": "/images/shoreline.webp",
+        "alt": "Photographer standing on wet rocks as the sun breaks through clouds over the sea",
         "width": 2000,
         "height": 1500
-      }
-    },
-    {
-      "id": "helix",
-      "title": "Helix",
-      "category": "Interiors",
-      "caption": "Looking down five floors",
-      "featured": true,
-      "image": {
-        "src": "/images/helix.webp",
-        "alt": "Spiral staircase seen from above, curling into the dark",
-        "width": 2000,
-        "height": 1500
-      }
-    },
-    {
-      "id": "embrace",
-      "title": "Embrace",
-      "category": "Sculpture",
-      "caption": "Two figures, one gesture",
-      "featured": true,
-      "image": {
-        "src": "/images/embrace.webp",
-        "alt": "Marble sculpture of a winged figure embracing a woman",
-        "width": 2000,
-        "height": 1335
-      }
-    },
-    {
-      "id": "arcade",
-      "title": "Arcade",
-      "category": "Architecture",
-      "caption": "Concrete arches in series",
-      "featured": false,
-      "image": {
-        "src": "/images/arcade.webp",
-        "alt": "Black and white view up at repeating concrete arches",
-        "width": 1500,
-        "height": 2000
-      }
-    },
-    {
-      "id": "seraph",
-      "title": "Seraph",
-      "category": "Sculpture",
-      "caption": "Stone that seems to breathe",
-      "featured": false,
-      "image": {
-        "src": "/images/seraph.webp",
-        "alt": "Black and white profile of a carved angel with curled hair",
-        "width": 1500,
-        "height": 2000
-      }
-    },
-    {
-      "id": "threshold",
-      "title": "Threshold",
-      "category": "Interiors",
-      "caption": "Toward the light",
-      "featured": false,
-      "image": {
-        "src": "/images/threshold.webp",
-        "alt": "Dark symmetrical staircase rising to a bright window",
-        "width": 1501,
-        "height": 2000
       }
     }
   ],
@@ -166,7 +179,7 @@
   },
   "gallery": {
     "title": "Gallery",
-    "description": "Sculpture, architecture and interiors. Choose a frame to look closer.",
+    "description": "Studio, field, portrait and landscape. Choose a frame to look closer.",
     "allLabel": "All",
     "filterLabel": "Filter gallery by category",
     "listLabel": "Creative work gallery"
